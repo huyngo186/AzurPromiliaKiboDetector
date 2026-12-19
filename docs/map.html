@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Azur Promilia Kibo Map</title>
+<link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?v=2">
+<link rel="shortcut icon" href="/favicon.svg?v=2">
+<style>
+:root {
+  color-scheme: dark;
+  font: 14px/1.45 "Segoe UI", Inter, system-ui, sans-serif;
+  background: #080d16;
+  color: #e9f0fb;
+  --panel: #101927;
+  --line: #25364b;
+  --muted: #91a3ba;
+  --cyan: #64d8e8;
+  --gold: #f8c85c;
+  --shadow: 0 18px 50px #0005;
+}
+* { box-sizing: border-box; }
+body {
+  display: flex; flex-direction: column; height: 100vh; min-height: 500px; margin: 0;
+  background: radial-gradient(ellipse at 18% -25%, #1c3851 0, transparent 44%),
+              radial-gradient(ellipse at 100% 100%, #16243b 0, transparent 38%), #080d16;
+}
+.topbar {
+  z-index: 2; display: flex; align-items: center; gap: 22px; min-height: 82px;
+  padding: 14px 22px; border-bottom: 1px solid #26384d; background: #0b1220ef;
+  box-shadow: 0 8px 28px #0003;
+}
+.brand { display: flex; align-items: center; gap: 12px; min-width: 205px; }
+.brand-mark {
+  display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid #6de4ef66;
+  border-radius: 14px; background: linear-gradient(145deg, #4ad2de33, #77a9ff22);
+  color: #a8f6f4; font-size: 21px; box-shadow: inset 0 0 18px #5cdce522;
+}
+.brand-copy { display: flex; flex-direction: column; line-height: 1.15; }
+.brand-copy strong { font-size: 15px; letter-spacing: .02em; }
+.brand-copy span { margin-top: 5px; color: #8fa2bb; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; }
+.toolbar { display: flex; align-items: center; gap: 9px; flex: 1; min-width: 0; }
+.map-picker { display: flex; align-items: center; gap: 9px; color: #9fb1c9; font-size: 12px; font-weight: 600; }
+.topbar select, .topbar button {
+  height: 38px; padding: 0 13px; border: 1px solid #33475f; border-radius: 10px;
+  background: #142238; color: #e9f0fb; font: 600 12px "Segoe UI", sans-serif;
+  transition: background .16s, border-color .16s, transform .16s;
+}
+.map-picker select { min-width: 180px; }
+.topbar select:focus, .topbar button:focus-visible { outline: 2px solid #64d8e8aa; outline-offset: 2px; }
+.topbar select:hover, .topbar button:hover { border-color: #5d829f; background: #1a2c44; }
+.topbar button { cursor: pointer; white-space: nowrap; }
+.topbar #autoFollow { color: #a8e9eb; }
+.topbar #centerPlayer { border-color: #46b6c8; background: linear-gradient(135deg, #147c91, #2864a2); color: #fff; box-shadow: 0 5px 20px #128da333; }
+.topbar #centerPlayer:hover { transform: translateY(-1px); background: linear-gradient(135deg, #1996a8, #3479bd); }
+.topbar #refresh { width: 40px; padding: 0; font-size: 18px; }
+.status-pill {
+  display: flex; align-items: center; gap: 8px; padding: 8px 12px;
+  border: 1px solid #2f465e; border-radius: 999px; background: #111d2c;
+  color: #aebfd4; font-size: 11px; white-space: nowrap;
+}
+.status-pill::before { width: 7px; height: 7px; border-radius: 50%; background: #64d8e8; box-shadow: 0 0 10px #64d8e888; content: ""; }
+.status-pill.is-connected::before { background: #57dc9e; box-shadow: 0 0 10px #57dc9e99; }
+.status-pill.is-disconnected::before { background: #ff7b76; box-shadow: 0 0 10px #ff7b7688; }
+.status-pill.is-loading::before { background: #f2bd63; box-shadow: 0 0 10px #f2bd6388; }
+main {
+  display: grid; grid-template-columns: minmax(0, 1fr) 350px; gap: 16px;
+  flex: 1; min-height: 0; padding: 17px 20px 14px;
+}
+.stage {
+  position: relative; min-width: 0; min-height: 0; overflow: hidden;
+  border: 1px solid #30425a; border-radius: 18px;
+  background: radial-gradient(ellipse at 50% 30%, #152236, #0b121e 70%); box-shadow: var(--shadow);
+}
+.stage::after {
+  position: absolute; z-index: 2; inset: 0; border-radius: inherit; pointer-events: none;
+  box-shadow: inset 0 0 0 1px #ffffff08, inset 0 -50px 120px #03081255; content: "";
+}
+canvas { position: relative; z-index: 1; display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+canvas:active { cursor: grabbing; }
+.hint {
+  position: absolute; z-index: 3; bottom: 16px; left: 16px; padding: 8px 12px;
+  border: 1px solid #ffffff16; border-radius: 9px; background: #09111ddb;
+  color: #afbed0; font-size: 11px; box-shadow: 0 5px 16px #0004; backdrop-filter: blur(12px);
+}
+.map-legend {
+  position: absolute; z-index: 3; top: 15px; right: 15px; display: grid;
+  grid-template-columns: repeat(2, auto); gap: 9px 14px; padding: 11px 13px;
+  border: 1px solid #ffffff1a; border-radius: 11px; background: #09111ddb;
+  color: #d2deec; font-size: 11px; box-shadow: 0 5px 16px #0004; backdrop-filter: blur(12px);
+  pointer-events: none;
+}
+.map-legend span { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.legend-mark { display: inline-block; width: 10px; height: 10px; flex: 0 0 10px; }
+.legend-player { border: 2px solid #fff; border-radius: 50%; background: #4ca8ff; }
+.legend-kibo { border: 1px solid #fff4cf; border-radius: 50%; background: #ffd166; }
+.legend-boss { border: 2px solid #ff8b76; border-radius: 50%; background: #101827; }
+.legend-teleport { width: 9px; height: 9px; margin: 0 1px; transform: rotate(45deg); border: 1px solid #b8f2ff; background: #56cbe1; }
+.legend-teleport-icon { width: 18px; height: 18px; flex: 0 0 18px; object-fit: contain; }
+aside { display: flex; flex-direction: column; gap: 11px; min-width: 0; min-height: 0; overflow: auto; padding: 1px 2px 4px 0; }
+.side-card {
+  padding: 15px 16px; border: 1px solid #293b51; border-radius: 15px;
+  background: linear-gradient(145deg, #132034ee, #0f1928ee); box-shadow: 0 9px 24px #0002;
+}
+.side-card h2 {
+  display: flex; align-items: center; gap: 9px; margin: 0 0 12px;
+  color: #d5e1ef; font-size: 12px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+}
+.side-card h2::before { width: 7px; height: 7px; border-radius: 3px; background: var(--cyan); box-shadow: 0 0 12px #64d8e866; content: ""; }
+.player-card h2::before { background: #68adff; box-shadow: 0 0 12px #68adff77; }
+.targets-card h2::before { background: var(--gold); box-shadow: 0 0 12px #f8c85c77; }
+.anchors-card h2::before { background: #a58cff; box-shadow: 0 0 12px #a58cff77; }
+.muted { color: var(--muted); line-height: 1.6; }
+.player-value { padding: 11px 12px; border: 1px solid #294563; border-radius: 10px; background: #0c1727; color: #b9ddff; font: 600 12px/1.6 Consolas, monospace; }
+.targets-card #targets, .anchors-card #anchors { max-height: 220px; overflow: auto; }
+.row { padding: 10px 0; border-bottom: 1px solid #25364b; }
+.row:last-child { padding-bottom: 0; border-bottom: 0; }
+.target-row { cursor: pointer; transition: padding .15s, background .15s; }
+.target-row:hover { padding-left: 8px; border-radius: 8px; background: #ffffff08; }
+.id { color: var(--gold); font-weight: 700; }
+.coord { margin-top: 4px; color: #a6b6cb; font: 11px/1.55 Consolas, "Cascadia Mono", monospace; }
+.note { margin: 0; padding: 10px 12px; border: 1px solid #765f2d; border-radius: 10px; background: #332a164f; color: #f1ce7c; line-height: 1.5; }
+.note:empty { display: none; }
+.help-copy { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
+.footer {
+  display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 20px;
+  border-top: 1px solid #24344a; background: #0b1220d9; color: #94a7c0; font-size: 11px;
+}
+.footer span { padding: 5px 9px; border: 1px solid #26394f; border-radius: 8px; background: #101b2a; }
+.footer span:last-child { margin-left: auto; border-color: transparent; background: transparent; color: #73869f; letter-spacing: .08em; text-transform: uppercase; }
+@media (max-width: 1120px) {
+  main { grid-template-columns: minmax(0, 1fr) 310px; gap: 12px; padding: 12px; }
+  .topbar { gap: 14px; padding: 12px 15px; }
+  .brand { min-width: 180px; }
+  .toolbar { gap: 6px; }
+  .map-picker { gap: 6px; }
+  .map-picker select { min-width: 145px; }
+}
+@media (max-width: 800px) {
+  body { height: auto; min-height: 100vh; }
+  .topbar { flex-wrap: wrap; gap: 10px; padding: 12px; }
+  .brand { min-width: 0; flex: 1; }
+  .status-pill { margin-left: auto; }
+  .toolbar { order: 3; flex-basis: 100%; overflow-x: auto; padding-bottom: 2px; }
+  .map-picker { flex: 1; }
+  .map-picker select { min-width: 110px; flex: 1; }
+  main { grid-template-columns: 1fr; grid-template-rows: minmax(50vh, 1fr) auto; min-height: calc(100vh - 150px); gap: 10px; padding: 10px; }
+  .stage { min-height: 50vh; border-radius: 14px; }
+  aside { display: grid; grid-template-columns: 1fr 1fr; align-content: start; overflow: visible; }
+  .side-card { padding: 12px; }
+  .side-card:last-of-type { grid-column: 1 / -1; }
+  .footer { flex-wrap: wrap; padding: 8px 10px; }
+  .footer span:last-child { margin-left: 0; }
+}
+@media (max-width: 520px) {
+  .brand-mark { width: 37px; height: 37px; }
+  .brand-copy strong { font-size: 13px; }
+  .status-pill { padding: 7px 9px; font-size: 10px; }
+  .toolbar { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 6px; }
+  .map-picker { grid-column: 1 / -1; }
+  .topbar select, .topbar button { height: 36px; padding: 0 9px; font-size: 11px; }
+  .topbar #refresh { width: 36px; }
+  .stage { min-height: 48vh; }
+  .hint { bottom: 10px; left: 10px; font-size: 10px; }
+  aside { grid-template-columns: 1fr; }
+  .side-card:last-of-type { grid-column: auto; }
+  .footer span { font-size: 10px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brand-mark" aria-hidden="true">✦</div><div class="brand-copy"><strong>Azur Promilia</strong><span>Kibo field map</span></div></div>
+  <div class="toolbar">
+    <label class="map-picker" for="mapSelect">World map<select id="mapSelect" aria-label="Select world map"></select></label>
+    <button id="autoFollow" type="button" aria-pressed="true">Auto-follow player map: ON</button>
+    <button id="centerPlayer" type="button">Center on player</button>
+    <button id="refresh" type="button" aria-label="Refresh map data" title="Refresh">↻</button>
+  </div>
+  <span id="status" class="status-pill">Connecting...</span>
+</header>
+<main class="workspace">
+<div class="stage">
+    <canvas id="map" aria-label="Interactive world map"></canvas>
+    <div class="map-legend" role="group" aria-label="Map marker legend">
+      <span><i class="legend-mark legend-player"></i>Player</span>
+      <span><i class="legend-mark legend-kibo"></i>Detected Kibo</span>
+      <span><i class="legend-mark legend-boss"></i>Boss</span>
+      <span><img id="teleportLegendIcon" class="legend-teleport-icon" alt="" hidden><i id="teleportLegendFallback" class="legend-mark legend-teleport"></i>Teleport</span>
+    </div>
+    <div class="hint">Scroll to zoom - drag to pan - double-click to reset</div>
+  </div>
+  <aside class="sidebar">
+    <section class="side-card player-card"><h2>Player position</h2><div id="playerInfo" class="player-value">Waiting for player coordinates...</div></section>
+    <section class="side-card targets-card"><h2>Detected Kibo</h2><div id="targets" class="muted">Loading local game state...</div></section>
+    <section class="side-card anchors-card"><h2>Nearest map anchors</h2><div id="anchors" class="muted">Select a scene to compare landmarks.</div></section>
+    <section class="side-card"><h2>Map coordinates</h2><p class="help-copy">Player and Kibo world X/Z coordinates are projected onto the selected scene. Y is elevation.</p></section>
+    <p id="message" class="note"></p>
+  </aside>
+</main>
+<footer class="footer"><span id="scene">Scene: -</span><span id="coords">Coordinates: -</span><span>Local read-only view</span></footer><script>
+const canvas=document.querySelector('#map'),ctx=canvas.getContext('2d'),selector=document.querySelector('#mapSelect');
+let maps=[],targets=[],heartbeat={},player=null,selected=null,image=null,tiles=[],imageToken=0,iconCache=new Map(),view={scale:1,x:0,y:0},drag=null,autoFollowPlayer=true;
+try{autoFollowPlayer=localStorage.getItem('kiboMapAutoFollowPlayer')!=='false'}catch{}
+function renderAutoFollow(){const button=document.querySelector('#autoFollow');button.textContent=`Auto-follow player map: ${autoFollowPlayer?'ON':'OFF'}`;button.setAttribute('aria-pressed',String(autoFollowPlayer))}
+function renderLiveStatus(){
+  const badge=document.querySelector('#status');
+  const timestamp=Number(heartbeat.ts);
+  const rawAge=Number.isFinite(timestamp)&&timestamp>0?Date.now()/1000-timestamp:null;
+  const age=rawAge===null?null:Math.floor(Math.max(0,rawAge));
+  const fresh=rawAge!==null&&rawAge>=-2&&rawAge<=5;
+  const state=heartbeat.state||'unknown';
+  const connected=fresh&&state==='world';
+  const loading=fresh&&state==='loading';
+  badge.classList.toggle('is-connected',connected);
+  badge.classList.toggle('is-loading',loading);
+  badge.classList.toggle('is-disconnected',!connected&&!loading);
+  const ageLabel=age===null?'no heartbeat':age===0?'just now':age+'s ago';
+  if(connected)badge.textContent='Connected | '+targets.length+' Kibo | updated '+ageLabel;
+  else if(loading)badge.textContent='Loading | heartbeat '+ageLabel;
+  else if(state==='stopped')badge.textContent='Stopped | heartbeat '+ageLabel;
+  else if(age!==null)badge.textContent='Stale | heartbeat '+ageLabel;
+  else badge.textContent='Disconnected | no heartbeat';
+  badge.title=age===null?'No valid mod heartbeat has been received.':'Last mod heartbeat: '+ageLabel+'.';
+}
+function renderLegend(){
+  const map=activeMap();
+  const icon=document.querySelector('#teleportLegendIcon');
+  const fallback=document.querySelector('#teleportLegendFallback');
+  const teleport=(map?.waypoints||[]).find(waypoint=>
+    ['transfer_node','sub_transfer_node','cross_map_transfer'].includes(waypoint.category)&&waypoint.icon_available);
+  if(!teleport){icon.hidden=true;fallback.hidden=false;return}
+  const url='/api/icon?scene_id='+encodeURIComponent(map.scene_id)+'&id='+encodeURIComponent(teleport.id);
+  icon.onload=()=>{icon.hidden=false;fallback.hidden=true};
+  icon.onerror=()=>{icon.hidden=true;fallback.hidden=false};
+  if(icon.dataset.src!==url){icon.dataset.src=url;icon.src=url}
+}
+function headers(text){const out={};for(const line of text.split(/\r?\n/)){if(line.startsWith('#')&&line.includes('=')){const i=line.indexOf('=');out[line.slice(1,i)]=line.slice(i+1)}}return out}
+function parseTargets(text){const h=headers(text),rows=[];for(const line of text.split(/\r?\n/)){if(!line||line.startsWith('#'))continue;const v=line.split(',').map(Number);if(v.length===4&&v.every(Number.isFinite))rows.push({id:String(Math.trunc(v[0])),x:v[1],y:v[2],z:v[3]})}return {headers:h,rows}}
+function project(m,x,z){const [sw,sh]=m.scene_size,[ox,oz]=m.offset,scaleX=m.width/sw,scaleY=m.height/sh,a=m.rotation*Math.PI/180,c=Math.cos(a),s=Math.sin(a),dx=x-ox,dz=z-oz;return [m.width/2+scaleX*(c*dx+s*dz),m.height/2-scaleY*(c*dz-s*dx)]}
+function selectSceneForPlayer(scene,prior){if(scene&&maps.some(m=>String(m.scene_id)===String(scene)))return String(scene);return maps.some(m=>String(m.scene_id)===String(prior))?String(prior):null}
+function mapLabel(m){return ({100:'Sprout Valley',101:'Fleece City',200:'Charlulu Village',701:'Homestead'})[Number(m.scene_id)]||`Scene ${m.scene_id}`}
+function anchorLabel(wp){const kind=({transfer_node:'Teleport point',sub_transfer_node:'Minor teleport',cross_map_transfer:'Region exit',home_roadsign:'Home marker',commission:'Commission',boss:'Boss',mythical_boss:'Boss'})[wp.category]||'Waypoint';const hideId=['transfer_node','sub_transfer_node','cross_map_transfer','boss','mythical_boss'].includes(wp.category);return hideId?kind:`${kind} ${wp.id}`}
+function focusTarget(id){const t=targets.find(item=>item.id===String(id)),m=activeMap();if(!t||!m)return;if(heartbeat.map&&String(heartbeat.map)!==String(selected)){document.querySelector('#message').textContent='Select the live scene before focusing a Kibo.';return}const [x,y]=project(m,t.x,t.z),r=canvas.getBoundingClientRect();view.scale=Math.max(view.scale,Math.min(r.width,r.height)/2500);view.x=r.width/2-x*view.scale;view.y=r.height/2-y*view.scale;draw()}
+function focusPlayer(){const m=activeMap();if(!m)return;if(!player){document.querySelector('#message').textContent='Player coordinates are not available from the current heartbeat.';return}if(heartbeat.map&&String(heartbeat.map)!==String(selected)){document.querySelector('#message').textContent='Select the live scene before focusing the player.';return}const [x,y]=project(m,player.x,player.z),r=canvas.getBoundingClientRect();view.scale=Math.max(view.scale,Math.min(r.width,r.height)/2500);view.x=r.width/2-x*view.scale;view.y=r.height/2-y*view.scale;draw()}
+function resize(){const r=canvas.getBoundingClientRect(),d=window.devicePixelRatio||1;canvas.width=Math.max(1,Math.round(r.width*d));canvas.height=Math.max(1,Math.round(r.height*d));draw()}
+function activeMap(){return maps.find(m=>String(m.scene_id)===String(selected))}
+function loadImage(){const m=activeMap(),token=++imageToken;image=null;tiles=[];view={scale:0,x:0,y:0};if(m&&m.image){const img=new Image();img.onload=()=>{if(token!==imageToken)return;image=img;resetView()};img.onerror=()=>{if(token===imageToken)resetView()};img.src='/api/image?scene_id='+encodeURIComponent(m.scene_id)}else if(m&&(m.tiles||[]).length){tiles=m.tiles.map(tile=>{const img=new Image();const item={...tile,image:img};img.onload=()=>{if(token===imageToken)draw()};img.src='/api/tile?scene_id='+encodeURIComponent(m.scene_id)+'&row='+tile.row+'&col='+tile.col;return item});resetView()}else resetView();draw()}
+function resetView(){const m=activeMap();if(!m)return;const r=canvas.getBoundingClientRect(),fit=Math.min(r.width/m.width,r.height/m.height);view={scale:fit,x:(r.width-m.width*fit)/2,y:(r.height-m.height*fit)/2};draw()}
+function niceStep(span){const raw=Math.max(span/6,0.1),base=Math.pow(10,Math.floor(Math.log10(raw))),n=raw/base;return (n<=1?1:n<=2?2:n<=5?5:10)*base}
+function drawCoordinatePlot(w,h){ctx.fillStyle='#090d13';ctx.fillRect(0,0,w,h);if(!targets.length){ctx.fillStyle='#f4c66b';ctx.font='16px Segoe UI';ctx.fillText('No targets in the current snapshot.',24,40);return}let minX=Math.min(...targets.map(t=>t.x)),maxX=Math.max(...targets.map(t=>t.x)),minZ=Math.min(...targets.map(t=>t.z)),maxZ=Math.max(...targets.map(t=>t.z));if(maxX-minX<100){minX-=50;maxX+=50}if(maxZ-minZ<100){minZ-=50;maxZ+=50}const padX=(maxX-minX)*.12,padZ=(maxZ-minZ)*.12;minX-=padX;maxX+=padX;minZ-=padZ;maxZ+=padZ;const left=64,right=24,top=42,bottom=54,pw=Math.max(1,w-left-right),ph=Math.max(1,h-top-bottom),sx=x=>left+(x-minX)/(maxX-minX)*pw,sy=z=>top+(maxZ-z)/(maxZ-minZ)*ph,stepX=niceStep(maxX-minX),stepZ=niceStep(maxZ-minZ);ctx.font='12px Consolas,monospace';ctx.lineWidth=1;for(let x=Math.ceil(minX/stepX)*stepX;x<=maxX;x+=stepX){const px=sx(x);ctx.strokeStyle=Math.abs(x)<1e-8?'#637b9c':'#263346';ctx.beginPath();ctx.moveTo(px,top);ctx.lineTo(px,top+ph);ctx.stroke();ctx.fillStyle='#9baabe';ctx.textAlign='center';ctx.fillText(String(Number(x.toFixed(2))),px,top+ph+20)}for(let z=Math.ceil(minZ/stepZ)*stepZ;z<=maxZ;z+=stepZ){const py=sy(z);ctx.strokeStyle=Math.abs(z)<1e-8?'#637b9c':'#263346';ctx.beginPath();ctx.moveTo(left,py);ctx.lineTo(left+pw,py);ctx.stroke();ctx.fillStyle='#9baabe';ctx.textAlign='right';ctx.fillText(String(Number(z.toFixed(2))),left-8,py+4)}ctx.fillStyle='#c4d2e4';ctx.textAlign='center';ctx.font='13px Segoe UI';ctx.fillText('World X',left+pw/2,h-12);ctx.save();ctx.translate(17,top+ph/2);ctx.rotate(-Math.PI/2);ctx.fillText('World Z',0,0);ctx.restore();for(const t of targets){const x=sx(t.x),y=sy(t.z);ctx.beginPath();ctx.fillStyle='#ffd166';ctx.strokeStyle='#261d0a';ctx.lineWidth=2;ctx.arc(x,y,8,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.textAlign='left';ctx.font='12px Segoe UI';ctx.fillStyle='#fff4cf';ctx.fillText(t.id,x+11,y+4)}ctx.fillStyle='#f4c66b';ctx.textAlign='left';ctx.font='13px Segoe UI';ctx.fillText('Coordinate plot only · map image/projection metadata unavailable',left,22)}
+function draw(){const d=window.devicePixelRatio||1,w=canvas.width/d,h=canvas.height/d;ctx.setTransform(d,0,0,d,0,0);ctx.clearRect(0,0,w,h);ctx.fillStyle='#090d13';ctx.fillRect(0,0,w,h);const m=activeMap();if(!m){drawCoordinatePlot(w,h);return}if(!view.scale)resetView();ctx.save();ctx.translate(view.x,view.y);ctx.scale(view.scale,view.scale);if(image)ctx.drawImage(image,0,0,m.width,m.height);else if(tiles.length){for(const tile of tiles)if(tile.image.complete&&tile.image.naturalWidth)ctx.drawImage(tile.image,tile.col*tile.width,tile.row*tile.height,tile.width,tile.height)}else{ctx.fillStyle='#151e2a';ctx.fillRect(0,0,m.width,m.height);ctx.strokeStyle='#314057';ctx.lineWidth=1/view.scale;ctx.strokeRect(0,0,m.width,m.height);ctx.fillStyle='#71839b';ctx.font=`${16/view.scale}px Segoe UI`;ctx.fillText('Terrain image missing - coordinates and anchor IDs only',m.width*.04,m.height*.08);for(let i=1;i<5;i++){ctx.strokeStyle='#222e3e';ctx.lineWidth=1/view.scale;ctx.beginPath();ctx.moveTo(m.width*i/5,0);ctx.lineTo(m.width*i/5,m.height);ctx.moveTo(0,m.height*i/5);ctx.lineTo(m.width,m.height*i/5);ctx.stroke()}}for(const wp of (m.waypoints||[])){const world=wp.world;if(!Array.isArray(world)||world.length<3)continue;const [x,y]=project(m,Number(world[0]),Number(world[2]));const icon=iconCache.get(String(m.scene_id)+':'+String(wp.id));if(icon?.complete&&icon.naturalWidth){const isBoss=wp.category==='boss'||wp.category==='mythical_boss';const size=(isBoss?22:28)/view.scale;if(isBoss){ctx.beginPath();ctx.arc(x,y,16/view.scale,0,Math.PI*2);ctx.fillStyle='#101827';ctx.fill();ctx.strokeStyle='#ff8b76';ctx.lineWidth=2.5/view.scale;ctx.stroke()}ctx.drawImage(icon,x-size/2,y-size/2,size,size)}else{ctx.fillStyle=wp.category==='boss'||wp.category==='mythical_boss'?'#ff765e':'#75d5ff';ctx.strokeStyle='#0b2530';ctx.lineWidth=1/view.scale;ctx.beginPath();ctx.arc(x,y,7/view.scale,0,Math.PI*2);ctx.fill();ctx.stroke()}ctx.fillStyle='#e5efff';ctx.font=`${11/view.scale}px Segoe UI`;ctx.fillText(anchorLabel(wp),x+12/view.scale,y-8/view.scale)}for(const t of targets){const [x,y]=project(m,t.x,t.z);ctx.beginPath();ctx.fillStyle='#ffd166';ctx.strokeStyle='#261d0a';ctx.lineWidth=2/view.scale;ctx.arc(x,y,9/view.scale,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.fillStyle='#fff4cf';ctx.font=`${12/view.scale}px Segoe UI`;ctx.fillText(t.id,x+12/view.scale,y+4/view.scale)}if(player&&(!heartbeat.map||String(heartbeat.map)===String(selected))){const [px,py]=project(m,player.x,player.z);ctx.beginPath();ctx.fillStyle='#4ca8ff';ctx.strokeStyle='#ffffff';ctx.lineWidth=2/view.scale;ctx.arc(px,py,10/view.scale,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.beginPath();ctx.fillStyle='#ffffff';ctx.arc(px,py,3/view.scale,0,Math.PI*2);ctx.fill();ctx.font=`${14/view.scale}px Segoe UI`;ctx.fillStyle='#ffffff';ctx.fillText('Player',px+14/view.scale,py-8/view.scale)}ctx.restore()}
+function renderList(){const box=document.querySelector('#targets');if(!targets.length){box.textContent='No targets in the current snapshot.';return}box.innerHTML=targets.map(t=>`<div class="row target-row" data-target-id="${t.id}" title="Click to focus on this Kibo"><div class="id">Kibo ID ${t.id}</div><div class="coord">Species unresolved · detector ID is a world marker ID</div><div class="coord">X ${t.x.toFixed(1)} | Y ${t.y.toFixed(1)} | Z ${t.z.toFixed(1)}</div></div>`).join('');box.querySelectorAll('[data-target-id]').forEach(row=>row.addEventListener('click',()=>focusTarget(row.dataset.targetId)))}
+function renderPlayer(){const box=document.querySelector('#playerInfo');box.textContent=player?`X ${player.x.toFixed(1)} | Y ${player.y.toFixed(1)} | Z ${player.z.toFixed(1)}`:'Player coordinates unavailable in the current heartbeat.'}
+function renderAnchors(){const box=document.querySelector('#anchors'),m=activeMap();if(!m){box.textContent='Select a scene to compare landmarks.';return}const wps=m.waypoints||[];if(!wps.length){box.textContent='No waypoint data for this map entry.';return}if(!targets.length){box.textContent=wps.length+' waypoint anchors loaded. No Kibo targets are present in the current snapshot.';return}box.innerHTML=targets.map(t=>{const nearest=wps.map(wp=>{const p=wp.world||[0,0,0],dx=Number(p[0])-t.x,dz=Number(p[2])-t.z;return {name:anchorLabel(wp),distance:Math.hypot(dx,dz)}}).sort((a,b)=>a.distance-b.distance).slice(0,2);return `<div class="row"><div><div class="id">Kibo ${t.id}</div>${nearest.map(n=>`<div class="coord">${n.name} | ${n.distance.toFixed(0)} m</div>`).join('')}</div></div>`}).join('')}
+async function refresh(){
+  try{
+    const response=await fetch('/api/data',{cache:'no-store'});
+    if(!response.ok)throw new Error((await response.text())||'HTTP '+response.status);
+    const data=await response.json();
+    maps=data.maps||[];
+    iconCache=new Map();
+    for(const map of maps){
+      for(const waypoint of map.waypoints||[]){
+        if(!waypoint.icon_available)continue;
+        const icon=new Image();
+        icon.onload=draw;
+        icon.src='/api/icon?scene_id='+encodeURIComponent(map.scene_id)+'&id='+encodeURIComponent(waypoint.id);
+        iconCache.set(String(map.scene_id)+':'+String(waypoint.id),icon);
+      }
+    }
+    heartbeat=headers(data.heartbeat||'');
+    targets=parseTargets(data.targets||'').rows;
+    const playerValues=(heartbeat.player||'').split(',').map(Number);
+    const playerFresh=heartbeat.state==='world'&&Number(heartbeat.ts)>0&&Math.abs(Date.now()/1000-Number(heartbeat.ts))<5;
+    player=playerFresh&&playerValues.length===3&&playerValues.every(Number.isFinite)
+      ?{x:playerValues[0],y:playerValues[1],z:playerValues[2]}:null;
+    const current=heartbeat.map;
+    const prior=selected;
+    selector.replaceChildren();
+    const placeholder=document.createElement('option');
+    placeholder.value='';
+    placeholder.textContent='Select scene';
+    selector.append(placeholder,...maps.map(map=>{
+      const option=document.createElement('option');
+      option.value=String(map.scene_id);
+      option.textContent=mapLabel(map)+' ('+map.scene_id+')';
+      return option;
+    }));
+    selected=autoFollowPlayer?selectSceneForPlayer(current,prior):selectSceneForPlayer(null,prior);
+    selector.value=selected||'';
+    renderLegend();
+    renderLiveStatus();
+    document.querySelector('#scene').textContent='Scene: '+(current||'unknown');
+    document.querySelector('#message').textContent=maps.length
+      ?(selected
+        ?(activeMap()?.image||activeMap()?.tiles_available?'Map terrain loaded from local assets.':'Projection data is loaded, but terrain tiles are missing.')
+        :(current?'Live scene has no map entry.':'Scene ID unavailable. Choose a scene manually.'))
+      :'No compatible map metadata is configured. The coordinate plot shows relative X/Z only.';
+    renderPlayer();
+    renderList();
+    renderAnchors();
+    if(selected!==prior)loadImage();
+    else draw();
+  }catch(error){
+    const badge=document.querySelector('#status');
+    badge.classList.remove('is-connected','is-loading');
+    badge.classList.add('is-disconnected');
+    badge.textContent='Disconnected';
+    badge.title=error.message;
+    document.querySelector('#message').textContent=error.message;
+  }
+}
+selector.addEventListener('change',()=>{selected=selector.value;renderLegend();loadImage()});document.querySelector('#refresh').addEventListener('click',refresh);window.addEventListener('resize',resize);canvas.addEventListener('wheel',e=>{e.preventDefault();const r=canvas.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top,worldX=(mx-view.x)/view.scale,worldY=(my-view.y)/view.scale,factor=e.deltaY<0?1.15:1/1.15;view.scale*=factor;view.x=mx-worldX*view.scale;view.y=my-worldY*view.scale;draw()},{passive:false});canvas.addEventListener('pointerdown',e=>{canvas.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,viewX:view.x,viewY:view.y}});canvas.addEventListener('pointermove',e=>{if(drag){view.x=drag.viewX+e.clientX-drag.x;view.y=drag.viewY+e.clientY-drag.y;draw()}});canvas.addEventListener('pointerup',()=>drag=null);canvas.addEventListener('dblclick',resetView);resize();refresh();setInterval(refresh,1500);
+document.querySelector('#centerPlayer').addEventListener('click',focusPlayer);
+document.querySelector('#autoFollow').addEventListener('click',()=>{autoFollowPlayer=!autoFollowPlayer;try{localStorage.setItem('kiboMapAutoFollowPlayer',String(autoFollowPlayer))}catch{}renderAutoFollow();if(autoFollowPlayer){const next=selectSceneForPlayer(heartbeat.map,selected);if(next!==selected){selected=next;selector.value=selected||'';renderLegend();loadImage()}}});renderAutoFollow();
+</script>
+</body></html>

@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "product": "AzurLua.ModManager",
+  "files": [
+    {
+      "path": "AzurLuaHost.0.2.2.dll",
+      "hashes": [
+        "feaacf668375e342d5ab7b4c628a07aaaa40a032be81767621c98250597f2070",
+        "8c89606e6f029f154b4775177712a999fc26c22d21ef8b0df5b1a9cc93b0b453",
+        "53e8ecda3f935c01d14aa459a3e8eac14ce6981f93581fa34f619293b7bb39b1",
+        "ff49f032af3d59c8c8077bb2631cfa328d7d1f0346e04ac862ae9266125fbee8",
+        "ad18428bd7a35f95e061ac264d9e50f7ac3ea91e3dc2d56c62b89d80e908a4a7"
+      ]
+    },
+    {
+      "path": "AzurLuaModManager.exe",
+      "hashes": [
+        "0dfbb60bed46be49a45097128b5fab84f63c07881f2ec96873185cda622f26e3",
+        "52f3cb4f0591d39ba4af9f9d0ddfe8e3727837975855bcf2ee47976897f3720e",
+        "36350c0bca7dcbec16929d4eb337f3ff2f47b3854d83db90ade0f1e00f147ea4",
+        "79e1f738def074bfb2d381474b3dad218d39ab5fb9f54791c76c3396b64ff561",
+        "df50433c36b2ffd4ff0976fae5d5fc6f4d1601d962ff4164ab9fa9d757298e72",
+        "187f9933d55cd9ccd06f75d21b29d71ef1fc0e4f4d147a7417accb9264f63c32",
+        "8497106987e56582c2cefd70b04ba2250fecaa44b6d26f18c80798c362d28125",
+        "537ab201225822029499f4bef005482652ba31948c46be0b8ba68bb429d10e4a"
+      ]
+    },
+    {
+      "path": "licenses/Lua.txt",
+      "hashes": [
+        "d1f51991ae78b089d96ed969246ddaa2b95fccda29a567b4235dfbd3335b81f3"
+      ]
+    },
+    {
+      "path": "licenses/MinHook.txt",
+      "hashes": [
+        "d5c2224982b0b95a16b098a561335fa93f3eaf4d0aa964b7843edb986df78dc8"
+      ]
+    },
+    {
+      "path": "mods/camera.nofade/guard.lua",
+      "hashes": [
+        "8b2584bf816703c47fa6677ed2e8cf143a0e2754d1cf58421707cb4c89ed3970"
+      ]
+    },
+    {
+      "path": "mods/camera.nofade/main.lua",
+      "hashes": [
+        "ecd4a161635a27091407532ce324c744d210f35ec605e9772ce6446fec679b58",
+        "c8665dd3c352224a0794646d3251a1b6eb36733ce2607e2bd363d4c39d14bf52"
+      ]
+    },
+    {
+      "path": "mods/camera.nofade/mod.ini",
+      "hashes": [
+        "debfee36ca4326d85604365bcc1075d2892b3e77d2cb7494cf497a4c1e195575",
+        "b430d6578f6c463dc8326d6e09f6f621fafc66b36a1453053516c86145a8d6ca"
+      ]
+    },
+    {
+      "path": "mods/trial.party/bridge.lua",
+      "hashes": [
+        "d552bd7a39310c0f1e9f0c3c3e2c073231653486ee9406c0552d7810ae84af78",
+        "5a60766a07cf294deca0c7c2c870fbb26a6b6335bf6ff489d17fac6c62573376"
+      ]
+    },
+    {
+      "path": "mods/trial.party/build_profile.lua",
+      "hashes": [
+        "bae275e5d7651388f0c6f5b7d221d65e01590f219710580284edd4323fa9fb48"
+      ]
+    },
+    {
+      "path": "mods/trial.party/builder.lua",
+      "hashes": [
+        "1cc0ae23393a8c134b437ef0cec044e4ede5ad7fc3cb3078f14969046fd32f51",
+        "ec61b9343b60881553587ef077dca456f4ca54dca52a6127e05aed79c7d6bba1"
+      ]
+    },
+    {
+      "path": "mods/trial.party/catalog.lua",
+      "hashes": [
+        "ba767275588a1036655af99137f461046453170f7791d379d98d01c24448b85d",
+        "9846456438d9ee6992d5403010fe48eefa2ba40016934f32488d8f1e586a2b2c"
+      ]
+    },
+    {
+      "path": "mods/trial.party/hotkey.lua",
+      "hashes": [
+        "fbaa1955084c5de8af6e20a2ed9333dac919868ac0af092884910f54db6575b8"
+      ]
+    },
+    {
+      "path": "mods/trial.party/loadout.lua",
+      "hashes": [
+        "56d1d335ed1073703eab2176a81e7433ddab5784104abb5458752ebda272b9e7"
+      ]
+    },
+    {
+      "path": "mods/trial.party/main.lua",
+      "hashes": [
+        "eedc4a3e8af33e057c5ae838e857090d0d69dd4fcff80a9798517aa26559c10a",
+        "deb7fbc70a36acd3cc7906782cbe8a58f943ad7c7b3ac01e163a562f93259921",
+        "326b4f3fcb35b596f09c80d0decb07fc98847f631b17da116cde636d3e5b67be"
+      ]
+    },
+    {
+      "path": "mods/trial.party/mod.ini",
+      "hashes": [
+        "8245adc219bea10b4cd220762bac4efb8ae3057a1f3775012c3e71957651ee25",
+        "c4794a1b445ea57f8f9d3976d27cb82d16e88f0f885c8b0ea98ed7b70f1f61f7",
+        "a79915c584b2471afd73d003d6f131638a864538179143714e45a993d9c86036"
+      ]
+    },
+    {
+      "path": "mods/trial.party/party.lua",
+      "hashes": [
+        "1e6bbbcb10a126ebde221ee329a379d735d43143abff896155e730cfd73df74d",
+        "4b59f143ce5a871ef081085c81588ad9991b15e16093ba7a7b59edd53c22bf4f"
+      ]
+    },
+    {
+      "path": "mods/trial.party/single.lua",
+      "hashes": [
+        "e0a75759557611ccaae0903663d4309155ba38b5e89ae8ce2ac6ad3212079cd8",
+        "76886f189ff5f6216824ffc9840410cde8f7595f3d42fcaf8ef355ee9b3a6c92"
+      ]
+    },
+    {
+      "path": "mods/trial.party/sync_guard.lua",
+      "hashes": [
+        "6d3ee0cc839b3c623e0b6fb4bffab3ed56b7b833701814d297868d257ec8b571"
+      ]
+    },
+    {
+      "path": "mods/trial.party/team.lua",
+      "hashes": [
+        "83d5c44fd8b66bbf4ab9115aa4a458650f0ee84a54f4afcab35ec41b1cc4e8e6",
+        "52abc9e267b3832a34bdcba857372420085035c3c8f6bea79e364f14a227e274"
+      ]
+    },
+    {
+      "path": "mods/trial.party/ui.lua",
+      "hashes": [
+        "fb998a634662ffaa5d5f43b7683df853f2611f610fd25ff205fc1bbb6876c0d3",
+        "530aa8433813fdc9dc6eac9a882ac81bad322070a7a5bf181a1986eb69e849dc"
+      ]
+    },
+    {
+      "path": "mods/uid.display/bridge.lua",
+      "hashes": [
+        "5a60766a07cf294deca0c7c2c870fbb26a6b6335bf6ff489d17fac6c62573376"
+      ]
+    },
+    {
+      "path": "mods/uid.display/guard.lua",
+      "hashes": [
+        "addc59642d35e0425e66bb3db7ce1e88b865fd711d8f10dfa1cee0a10206a0cf",
+        "adfa395cfb79e16ff3e7a31bd950f06feea099392a3b0f28c9f9a77787d13166"
+      ]
+    },
+    {
+      "path": "mods/uid.display/main.lua",
+      "hashes": [
+        "f37cb7f1a2d1d11e69d11c93db092f86b45f4b5f43321f78421f71f0203eb80f",
+        "7bf574fcaabbaf5380e790dd35867f16d528ef516e0621b752513d52a0b799a4",
+        "561cc3b887112f26a64b9c094439a091a83037d4c36369dbcb7040ebffbf350a"
+      ]
+    },
+    {
+      "path": "mods/uid.display/mod.ini",
+      "hashes": [
+        "73dc294a126931bbd6227a558eb8aeaac6d1b86cb6ebb7b208546f36747a4bd7",
+        "32901674e05e56b236a82d550fd7251490e02b76452ba8e6c2424ecf68ed53bc",
+        "77ddfad77a92cdb1048fff107584d81b6a21dca74f1cff28a15ff48cf1a9cecb"
+      ]
+    },
+    {
+      "path": "mods/uid.display/render.lua",
+      "hashes": [
+        "4daca753598fdf16f25f3df6dc565481af0f3e334d70d94da1466ed2d99ca6da",
+        "2fb76fc70d6618a31ff92c5983eb7ffb8caca41ba60a7d380f4cfc85b91a3af5"
+      ]
+    },
+    {
+      "path": "mods/wardrobe.local/adapter.lua",
+      "hashes": [
+        "9e05bb7311f27d34ba71df9d75d037867c3d4979c1c536f405d773392b85e472"
+      ]
+    },
+    {
+      "path": "mods/wardrobe.local/bridge.lua",
+      "hashes": [
+        "5a60766a07cf294deca0c7c2c870fbb26a6b6335bf6ff489d17fac6c62573376"
+      ]
+    },
+    {
+      "path": "mods/wardrobe.local/main.lua",
+      "hashes": [
+        "dda9c9de9aa8085aa0d2db08650e4e266db9565dd5d6fb350ad818e1e886faaf",
+        "45610f779a9884d7f3b604df995b41989c4c23b873e43ff95d723c247513110a"
+      ]
+    },
+    {
+      "path": "mods/wardrobe.local/mod.ini",
+      "hashes": [
+        "8f5e95861eb8522e00f913e857683b4ae830dc6334316e7c4a85b56f16698783",
+        "45685efa32d7c9d5a033b9752f084da6be4852c4779d92a0a78983fc10a2f4ed"
+      ]
+    },
+    {
+      "path": "README.md",
+      "hashes": [
+        "7a57ef42df783709d36364c59034c2d09a9ae010c0b3dbf083efd68d254b927e",
+        "d91ec093b80211311870e3f1c97f0cf9b1e3dd0b7472d7622a3df72e98679d0a",
+        "532a3fb40590b7f61cfb9dc76f23cfaa041c13ddf0582688edc8e3b69ad5f1ff",
+        "8c35ea22b8603066f8be0536f90ec4c0cf39a8ac6b03bbf0d99b35cf0e00bce0",
+        "6f4d9c49bc134480b9f0ab4da2a92e7ae5b9d16da81a8a1008d51dfad9b457de",
+        "278d3571ec8ab50d02a1994ddd23d1c30a7565052e4f6cea19feae4a68ace3df",
+        "067a5fa8dd8e4667774640edd7bd0ad850b5bfee25daf6e42a89452c8532cfbd",
+        "82516768f8f31562dc7964e5658de73998dc5960a653d330fb08af7d1e4a08d7"
+      ]
+    },
+    {
+      "path": "runtime/bootstrap.lua",
+      "hashes": [
+        "4520e28a710daca12e89996acd17a62912f8c3c0a610860a618c9f8b11fbf633",
+        "6e887238811357053d8125837fcc3aed30f3598606a82398ca78fde3edbf936f"
+      ]
+    },
+    {
+      "path": "Uninstall.exe",
+      "hashes": [
+        "b1fae65fdca1a71e705bb4f1b57f60fbe4f8d2f6d668082c85c48e8a690e4e9a",
+        "6b1a59ccaa9e8423abace04d8f82f447730d29754ae219edc882d4d6ef44b440",
+        "5a3cfb889bffdebbbefe65e4c0ce890d6961908c4672b05d40746c229aadb5f2",
+        "6735e45d4e73ad9a1b38e28f5ce5d7264fd5ace175a716b43e9bf5af4cebac75",
+        "4a1608316c3575fb7413e591b729f88af171299d1ad4c090c0a7f8527ca1fce3",
+        "326a99a97029420aacd93e72aeb76003bc9c3ecc6278e0edb7260f91b2ddb110"
+      ]
+    },
+    {
+      "path": "VALIDATION.json",
+      "hashes": [
+        "179d72914c8d25f0d466dc7af9eb8c592afc289779701bda521f3770fa02f0b3",
+        "b6f6092087b81e637145436e3dd9b7b02c5358bc4e7b60a8959c0dd18d618df5",
+        "5e9c249ba19ce96afa642a56eee2cb94be95386bb4bf95fdfa90d588170846fc",
+        "fd26e056ac4f8a0f4011521f637f071556db8e08be4b5041aeb2ca5a91cc3a18",
+        "5e111035f25b9750ed06be7e9daf9abe151119e96c1acdf88669f951d1fee06f",
+        "1ab55d75fe63c71c9873ba3748dfba9af911503f162381f048afe5dc37af695f",
+        "6af7b2a3dd407e28db7461c7ad9ff3f20557288f3195269ca64747b4c7e647b1",
+        "7a81d640a2a436435ba01d104b1ce04b2292d9d4e92a8d34fa014ce7e4ae42f6"
+      ]
+    },
+    {
+      "path": "xinput1_4.dll",
+      "hashes": [
+        "8ed6ace3c4500a185f49a5e8c978789100dbeea3fb7848bcc4e6170266967d63"
+      ]
+    }
+  ]
+}

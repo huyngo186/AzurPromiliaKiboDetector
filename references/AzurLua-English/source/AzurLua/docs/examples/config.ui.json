@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "title": "Third-party example",
+  "description": "A mod-owned configuration page.",
+  "fields": [
+    {
+      "key": "enabled_effect",
+      "type": "checkbox",
+      "label": "Enable effect",
+      "default": true,
+      "group": "Options"
+    },
+    {
+      "key": "amount",
+      "type": "number",
+      "label": "Amount",
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "default": 0.25
+    },
+    {
+      "key": "count",
+      "type": "integer",
+      "label": "Count",
+      "min": 1,
+      "max": 20,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "key": "caption",
+      "type": "text",
+      "label": "Caption",
+      "default": "Example",
+      "max_length": 80
+    },
+    {
+      "key": "mode",
+      "type": "select",
+      "label": "Mode",
+      "default": "normal",
+      "options": [
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "quiet",
+          "label": "Quiet"
+        }
+      ]
+    },
+    {
+      "key": "toggle",
+      "type": "hotkey",
+      "label": "Toggle",
+      "default": {
+        "key": 120,
+        "control": false,
+        "alt": false,
+        "shift": false
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "apply",
+      "label": "Apply",
+      "values": {
+        "action": "apply"
+      }
+    },
+    {
+      "id": "restore",
+      "label": "Restore",
+      "save_fields": false,
+      "values": {
+        "action": "restore",
+        "enabled_effect": "false"
+      }
+    }
+  ]
+}
