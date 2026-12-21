@@ -21,12 +21,7 @@ On a Windows build machine with Python 3.14+ x64, Tk, pip and PowerShell, run `p
 
 Use Python 3.14+ x64 and [set up AzurLua](dependencies/README.md). The CLI and web server need only the Python standard library.
 
-| Windows shortcut | Opens |
-| --- | --- |
-| `Run-KiboAllInOne.cmd` | Terminal detector and browser map |
-| `Run-KiboDetector.cmd` | Terminal detector |
-| `Run-KiboMap.cmd` | Browser map |
-| `Run-AzurLuaManager.cmd` | English mod manager |
+From the repository root, run `python cli/kibo_detector.py` for the terminal detector or `python tools/map_server.py` for the browser map. To use both, run each command in a separate terminal.
 
 For another runtime location, set `KIBO_STATE` to the detector state directory or copy [paths.example.json](config/paths.example.json) to `config/paths.json`. Relative paths start at the repository root. See [map support](docs/MAP_SUPPORT.md) for local artwork.
 

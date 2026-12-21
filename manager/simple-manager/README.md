@@ -14,7 +14,7 @@ A small, independent Windows UI for managing Lua mods in an existing AzurLua ins
 
 ## Run
 
-Double-click `Run-AzurLuaSimpleManager.cmd`, or run:
+Run this command from the manager folder.
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\AzurLuaSimpleManager.ps1
