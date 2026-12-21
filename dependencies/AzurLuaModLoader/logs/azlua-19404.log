@@ -1,0 +1,4 @@
+2026-12-13 15:19:32 [1836] [runtime] AzurLuaHost 0.2.2 starting; waiting for IL2CPP
+2026-12-13 15:19:32 [1836] [runtime] MAIN_TICK_HOOK YooAsset.YooAssetsDriver.Update
+2026-12-13 15:19:32 [1836] [runtime] Hook installed; waiting for the first main-thread callback
+2026-12-13 15:19:32 [1836] [discovery] game-api.txt written; pass=1

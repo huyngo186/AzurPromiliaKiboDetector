@@ -1,0 +1,12 @@
+2026-12-14 08:14:14 [20800] [runtime] AzurLuaHost 0.2.2 starting; waiting for IL2CPP
+2026-12-14 08:14:14 [20800] [runtime] MAIN_TICK_HOOK YooAsset.YooAssetsDriver.Update
+2026-12-14 08:14:14 [20800] [runtime] Hook installed; waiting for the first main-thread callback
+2026-12-14 08:14:14 [20800] [discovery] game-api.txt written; pass=1
+2026-12-14 08:14:20 [15912] [kibo.detector] Kibo Detector MVP started; game settings are not modified.
+2026-12-14 08:14:20 [15912] [kibo.detector] STARTED
+2026-12-14 08:14:20 [15912] [runtime] LUA_READY Lua 5.4 modules initialized on Unity main thread
+2026-12-14 08:14:29 [20800] [discovery] game-api.txt written; pass=2
+2026-12-14 08:14:44 [20800] [discovery] game-api.txt written; pass=3
+2026-12-14 08:18:38 [15912] [kibo.detector] Kibo Detector tick error: kibo.detector/main.lua:223: Lua callback exceeded its 100 ms execution budget
+2026-12-14 08:22:50 [15912] [kibo.detector] Kibo Detector tick error: kibo.detector/main.lua:234: Lua callback exceeded its 100 ms execution budget
+2026-12-14 08:23:41 [15912] [kibo.detector] Kibo Detector tick error: kibo.detector/main.lua:234: Lua callback exceeded its 100 ms execution budget

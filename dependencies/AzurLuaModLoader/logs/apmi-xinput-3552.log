@@ -1,0 +1,4 @@
+2026-12-14 09:53:13 PID=3552 PROXY_ENTERED executable=D:\games\YostarGames\AZUPRO_JP\AzurPromiliaJP.exe
+2026-12-14 09:53:13 PID=3552 APMI_LOAD_BEGIN D:\projects\AzurPromiliaKiboDetector\dependencies\AzurLuaModLoader\AzurLuaHost.0.2.2.dll
+2026-12-14 09:53:13 PID=3552 APMI_DLL_LOADED actual=D:\projects\AzurPromiliaKiboDetector\dependencies\AzurLuaModLoader\AzurLuaHost.0.2.2.dll
+2026-12-14 09:53:13 PID=3552 Graphics initialization and visible mod effect still require in-game verification.

@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "id": "trial.party",
+      "name": "试用编队",
+      "version": "0.3.4",
+      "author": "horizon8964",
+      "description": "三位角色、等级、临阶与装备配置，默认 F8 应用／还原。",
+      "tags": [
+        "角色",
+        "编队"
+      ],
+      "repository": "AzurLua-TrialParty",
+      "url": "https://github.com/horizon8964/AzurLua-TrialParty/releases/download/v0.3.4/trial.party-0.3.4.zip",
+      "sha256": "23645d88867479304fe66ee376bb6c214f4803fe575e58cb9804637267ff2769"
+    },
+    {
+      "id": "camera.firstperson",
+      "name": "第一人称",
+      "version": "0.1.0",
+      "author": "horizon8964",
+      "description": "默认 F7 切换第一／第三人称，保留身体并隐藏头部和头发。",
+      "tags": [
+        "视角",
+        "相机"
+      ],
+      "repository": "AzurLua-FirstPerson",
+      "url": "https://github.com/horizon8964/AzurLua-FirstPerson/releases/download/v0.1.0/camera.firstperson-0.1.0.zip",
+      "sha256": "0e92d2f423cd3d880c91fb4d5ea9cd363c8c7e1d3de81850408b0901c71b8ed5"
+    },
+    {
+      "id": "camera.nofade",
+      "name": "角色反虚化",
+      "version": "0.1.2",
+      "author": "horizon8964",
+      "description": "关闭自机及宿舍人物的镜头虚化，保留物理碰撞，退出宿舍恢复 NPC 遮挡。",
+      "tags": [
+        "相机",
+        "显示"
+      ],
+      "repository": "AzurLua-NoFade",
+      "url": "https://github.com/horizon8964/AzurLua-NoFade/releases/download/v0.1.2/camera.nofade-0.1.2.zip",
+      "sha256": "1066aae901148594c86ff55a5e3e4e30e4e699ad47029ca30b838cba9d84773c"
+    },
+    {
+      "id": "wardrobe.local",
+      "name": "本地皮肤装扮",
+      "version": "0.1.2",
+      "author": "horizon8964",
+      "description": "选择本地皮肤外观，支持还原与皮肤专属技能。",
+      "tags": [
+        "角色",
+        "装扮"
+      ],
+      "repository": "AzurLua-Wardrobe",
+      "url": "https://github.com/horizon8964/AzurLua-Wardrobe/releases/download/v0.1.2/wardrobe.local-0.1.2.zip",
+      "sha256": "821d7b13d52cdfd7cfbd0c13fdac8fa15f4eeeeb30f86ffb98b7f23f10c93edc"
+    },
+    {
+      "id": "uid.display",
+      "name": "UID 与玩家名称",
+      "version": "0.2.1",
+      "author": "horizon8964",
+      "description": "隐藏或自定义本地 UID、玩家名称，覆盖个人信息与拍照。",
+      "tags": [
+        "界面",
+        "隐私"
+      ],
+      "repository": "AzurLua-UID",
+      "url": "https://github.com/horizon8964/AzurLua-UID/releases/download/v0.2.1/uid.display-0.2.1.zip",
+      "sha256": "5fe9491bfd47aed5da5ce0e799c2f3c8e55329d5c528e1dbf208aca55d83e0cf"
+    },
+    {
+      "id": "vehicle.local",
+      "name": "载具本地试用",
+      "version": "0.1.0",
+      "author": "horizon8964",
+      "description": "选择本地载具并骑乘，T 下车并恢复角色。",
+      "tags": [
+        "载具",
+        "探索"
+      ],
+      "repository": "AzurLua-Vehicles",
+      "url": "https://github.com/horizon8964/AzurLua-Vehicles/releases/download/v0.1.0/vehicle.local-0.1.0.zip",
+      "sha256": "26b1b7a3bbdde0f439c750eeaedebae2dec825c3189962644b67d2743416e820"
+    },
+    {
+      "id": "puzzle.jenga",
+      "name": "搭建必定成功",
+      "version": "0.1.0",
+      "author": "horizon8964",
+      "description": "鼠标搭建时自动对齐；退出小游戏或停用后还原。",
+      "tags": [
+        "小游戏"
+      ],
+      "repository": "AzurLua-Jenga",
+      "url": "https://github.com/horizon8964/AzurLua-Jenga/releases/download/v0.1.0/puzzle.jenga-0.1.0.zip",
+      "sha256": "21755d9e54e73f1ed6d5d49abb503523d094f10e50a427e070647969ef935e3d"
+    },
+    {
+      "id": "dorm.local",
+      "name": "宿舍角色与专属内景",
+      "version": "0.1.4",
+      "author": "horizon8964",
+      "description": "本地宿舍入住与角色风格记忆；实际加载专属内景，支持原生视角和移动。米砂、小玉、佩佩已实测。",
+      "tags": [
+        "宿舍",
+        "角色",
+        "内景"
+      ],
+      "repository": "AzurLua-Dorm",
+      "url": "https://github.com/horizon8964/AzurLua-Dorm/releases/download/v0.1.4/dorm.local-0.1.4.zip",
+      "sha256": "d1e88f289ea377aaa7e2a5ea25c060ce30afe1800ecf946e64bd7f248f8d54cf"
+    },
+    {
+      "id": "parts.hide",
+      "name": "部件显隐",
+      "version": "0.8.4",
+      "author": "horizon8964 / AzurLua PartsHide contributors",
+      "description": "F10 通用部件编辑；角色装扮预设、自动记忆、黑色背景、冻结角色与自由相机。需要管理器 0.2.19+。",
+      "tags": ["角色", "编辑", "显隐", "预设"],
+      "repository": "AzurLua-PartsHide",
+      "url": "https://github.com/horizon8964/AzurLua-PartsHide/releases/download/v0.8.4/parts.hide-0.8.4.zip",
+      "sha256": "82116f4bd6b0217ba341af8b32127e017276968d87c30a0466d3b629ee351267"
+    }
+  ]
+}

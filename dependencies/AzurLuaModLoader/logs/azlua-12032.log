@@ -1,0 +1,9 @@
+2026-12-14 08:56:22 [23428] [runtime] AzurLuaHost 0.2.2 starting; waiting for IL2CPP
+2026-12-14 08:56:22 [23428] [runtime] MAIN_TICK_HOOK YooAsset.YooAssetsDriver.Update
+2026-12-14 08:56:22 [23428] [runtime] Hook installed; waiting for the first main-thread callback
+2026-12-14 08:56:22 [23428] [discovery] game-api.txt written; pass=1
+2026-12-14 08:56:28 [16108] [kibo.detector] Kibo Detector MVP started; game settings are not modified.
+2026-12-14 08:56:28 [16108] [kibo.detector] STARTED
+2026-12-14 08:56:28 [16108] [runtime] LUA_READY Lua 5.4 modules initialized on Unity main thread
+2026-12-14 08:56:37 [23428] [discovery] game-api.txt written; pass=2
+2026-12-14 08:56:52 [23428] [discovery] game-api.txt written; pass=3

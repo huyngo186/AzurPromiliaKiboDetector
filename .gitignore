@@ -2,7 +2,5 @@
 assets/local/
 # Per-machine runtime and asset locations. Copy paths.example.json to configure locally.
 config/paths.json
-# Installed AzurLua runtime is per-PC; only dependency instructions are shared.
-dependencies/AzurLuaModLoader/
 # Local Windows diagnostic captures
 tools/traces/*.etl
