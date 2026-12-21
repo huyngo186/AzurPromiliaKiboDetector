@@ -51,7 +51,8 @@ def state_dir(explicit: str | None) -> Path:
     for candidate in candidates:
         if candidate.is_dir() and (candidate / "heartbeat.txt").exists():
             return candidate.resolve()
-    raise FileNotFoundError("State directory not found; pass --state-dir or set KIBO_STATE")
+    # The loader creates its state files only after the mod starts.
+    return candidates[0].resolve()
 
 
 def resolve_asset(raw: str, root: Path) -> Path:
@@ -83,6 +84,7 @@ def load_maps(path: Path) -> dict:
 class Handler(BaseHTTPRequestHandler):
     maps_path: Path
     state_path: Path
+    explicit_state: str | None = None
     asset_root: Path
 
     def _send(self, status: int, body: bytes, content_type: str) -> None:
@@ -104,8 +106,15 @@ class Handler(BaseHTTPRequestHandler):
         if parsed.path == "/api/data":
             try:
                 maps = load_maps(self.maps_path)
-                heartbeat = (self.state_path / "heartbeat.txt").read_text(encoding="utf-8-sig")
-                targets = (self.state_path / "targets.txt").read_text(encoding="utf-8-sig")
+                if not (self.state_path / "heartbeat.txt").is_file():
+                    Handler.state_path = state_dir(self.explicit_state)
+                try:
+                    heartbeat = (self.state_path / "heartbeat.txt").read_text(encoding="utf-8-sig")
+                    targets = (self.state_path / "targets.txt").read_text(encoding="utf-8-sig")
+                except FileNotFoundError:
+                    message = "Waiting for Kibo Detector. Start the game and enable kibo.detector."
+                    self._send(503, message.encode(), "text/plain; charset=utf-8")
+                    return
                 public_maps = []
                 for entry in maps["maps"]:
                     public_entry = {key: value for key, value in entry.items() if key != "image"}
@@ -208,6 +217,7 @@ def main() -> int:
     maps = load_maps(maps_path)
     Handler.maps_path = maps_path
     Handler.state_path = state_path
+    Handler.explicit_state = args.state_dir
     Handler.asset_root = Path(args.asset_root).resolve()
     server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     url = f"http://127.0.0.1:{args.port}/map.html"

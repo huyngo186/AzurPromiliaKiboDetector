@@ -242,15 +242,12 @@ def main() -> int:
         parser.error("--interval must be >= 0.1 and --stale-after must be >= 1")
 
     state_dir = resolve_state_dir(args.state_dir)
-    if state_dir is None:
-        print(
-            "AzurLua state directory not found. Pass --state-dir or set KIBO_STATE.\n"
-            "Expected folder: <AzurLua>/state/kibo.detector",
-            file=sys.stderr,
-        )
-        return 2
-
     try:
+        if state_dir is None:
+            print("Waiting for Kibo Detector. Start the game and enable kibo.detector. Ctrl+C to stop.")
+        while state_dir is None:
+            time.sleep(2)
+            state_dir = resolve_state_dir(args.state_dir)
         run(state_dir, args.interval, args.stale_after)
     except KeyboardInterrupt:
         print("\nStopped.")
