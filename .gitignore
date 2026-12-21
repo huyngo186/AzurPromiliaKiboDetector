@@ -1,6 +1,0 @@
-# Local game map assets; do not add them to source control or release archives.
-assets/local/
-# Per-machine runtime and asset locations. Copy paths.example.json to configure locally.
-config/paths.json
-# Local Windows diagnostic captures
-tools/traces/*.etl
