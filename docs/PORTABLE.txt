@@ -1,0 +1,26 @@
+Kibo Detector 0.1.0  |  Windows 10/11 x64  |  Azur Promilia JP
+
+1. Extract the entire ZIP to a writable folder. Keep the app folder next
+   to KiboDetector.exe. Python is included.
+2. Close the game. Open KiboDetector.exe and confirm AzurPromiliaJP.exe.
+   The official launcher is a different file. Setup detects a linked
+   AzurLua installation or installs the bundled runtime under data.
+3. Download from GitHub (~106 MiB) is selected by default for terrain
+   and icons. To skip the download, choose Keep current / coordinates
+   only or import an existing apc/map_textures folder.
+4. Select Complete setup. Start the game with the official launcher.
+   Keep Kibo Detector open. Open map brings up the local browser view.
+
+On later launches, open KiboDetector.exe. Settings lets you change map
+options. Repair checks the runtime link, enables the detector and restores
+missing module files. Exit the game before making module changes.
+Logs opens data/logs. Module backups are under data/backups.
+If downloading fails, retry to resume or choose Keep current.
+
+Choose a permanent folder before installing. AzurLua links the game to
+its installation path. Use its uninstaller before removing a new runtime.
+Share only the original ZIP. Your extracted folder contains local settings.
+
+Map metadata: https://github.com/ZhuiLanMin/AzurLua-KIBO
+Optional artwork: https://github.com/X-Zero-L/AzurPromiliaData
+Third-party licenses: app/licenses

@@ -1,1784 +1,1405 @@
 {
-  "version": 1,
-  "generated": "2026-12-04",
-  "source": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc",
   "maps": [
     {
-      "area_id": 100000,
       "scene_id": 100,
-      "name": "新芽山谷",
-      "width": 8192,
-      "height": 8192,
-      "reference_size": [
-        1536,
-        1536
-      ],
       "scene_size": [
         2100,
         2100
       ],
+      "width": 8192,
+      "height": 8192,
       "offset": [
         11,
         -44
       ],
       "rotation": 0,
-      "image": "",
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/3f0fd349e0b0ab356d811eed72e1560bf92af32f13fc61993156b4f57e45b9bc.webp"
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/0f3cefa46b2dd15f5691b527623a41654edaa6db9b9eda7c1ef36df4221b792d.webp"
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/64ffec6462318aa633bac2f0c095aa1856d934e783b05ad3d1b4326a6e7d851f.webp"
+        },
+        {
+          "row": 0,
+          "col": 3,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/df00c60cccdd91735c30eab127b10f4cf1f36d08b009157b09ad3c5a0f757414.webp"
+        },
+        {
+          "row": 0,
+          "col": 4,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/8f94a4f4cc300f680a3978c844f43c21d09bd7d8598a20b084d0c6debb65584b.webp"
+        },
+        {
+          "row": 0,
+          "col": 5,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/65d077d10d6066928e1f0328ad396d991d117272ed40d05a80303045125ccc03.webp"
+        },
+        {
+          "row": 0,
+          "col": 6,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/17d7090f3fc01fbbc82906e3718f10c3e85340ccb6674e37ab234353e9383559.webp"
+        },
+        {
+          "row": 0,
+          "col": 7,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/61fff8b07309e47399bc1722e014893e0f99570f0540f0f9c02d5161fb4ed817.webp"
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/991402f14e588385efb16cf61ec0acaa075b453aaabc330ef5351968e3d7aa6c.webp"
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/e598534b6a67415137e1ebc2096b56f86a0b8cf9eb0ec4806ac003c17ac16d5b.webp"
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/3ab7160750abac21e25284a75d19c85fdc1bf5cf84e3b1f3fcb83fc89e2c5fdc.webp"
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/a14fcb36ace4cb08956fa2d3bb864f78d6d8e19e5bdbe3e1d0bafa36ab1a6ee3.webp"
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/fc331a9f3b09ba6685b70735a3c65414f52fd6339c8842acb36174ccc2b1c17d.webp"
+        },
+        {
+          "row": 1,
+          "col": 5,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/3687b880034fc15439749f23c3bc06c08c0c5275deaa1de223daf4db69a15991.webp"
+        },
+        {
+          "row": 1,
+          "col": 6,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/d6bc6110b6d2339d3d1cc744e3d06e313b053bfce543754b49759ecfd015875e.webp"
+        },
+        {
+          "row": 1,
+          "col": 7,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/a002450d7b2b3c9ec468721fb144248dc63f32b5e7ab0a6a3eced99820379e0d.webp"
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/f0819e52de8033f2fbf59abc7628d2040bab6d721f050a341eb2f4a242af151e.webp"
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/b654f9ecef4e1ef8bf7028cf0900d4b03d3c09c3e7232acb3bc04110fe659249.webp"
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/762e6a687a7b8d8a0768e96b4324429de7071876d52210351623180fe107c252.webp"
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/a83ba78dca223c5f9e2e915e2460903a4f0d412f7e7bdfed44d6bbceeb2344e9.webp"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/355a6b9af817a0151b4dc9d5f022a7414f7a5873ee3ab306e0db02b1273e3a3d.webp"
+        },
+        {
+          "row": 2,
+          "col": 5,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/656f41e78b3e16b46bb7fc8e5c4284d951d037f2c298fd4180612ebe69643af3.webp"
+        },
+        {
+          "row": 2,
+          "col": 6,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/82b246728c436868aced2929d1da7f0d0c3b5e891e6bdad14e80c37957bb41fe.webp"
+        },
+        {
+          "row": 2,
+          "col": 7,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/958406237932d09b8ee802ab85613fc99612429f02ed85f4601b2100e31d7dfc.webp"
+        },
+        {
+          "row": 3,
+          "col": 0,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/3d27954c063e4af9f0d98ec04be36a2f9969c80ded2dd89987ec0ec8f170b97f.webp"
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/08720cfd9dbce4fc290b029e3ad7060d415b8cc72ad8c33b8575bddb9082370d.webp"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/a2d4c53856e0a1cf1bc95a7e083e2bb5ef41130c06b9d396249302c32ea56b17.webp"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/279b635678d51541a221415f33b122babeaabad0d56442944730738414562a6d.webp"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/e1d2eb2a07e1d942d5ee4db9c9ab0aa786c57188e90c49f26737fb742d18600d.webp"
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/b6f350987c2eb8f4e29fc5bdd6b44486593fed7b163e301439b922075d012f5b.webp"
+        },
+        {
+          "row": 3,
+          "col": 6,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/e2099ef409da094a158f91fa234e0d35d1ba0f3bdc1154ca929914f225401a55.webp"
+        },
+        {
+          "row": 3,
+          "col": 7,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/b12322d91e79da51b54ecc4dab3ced0627047831fafdf846b374f9afd85b9be2.webp"
+        },
+        {
+          "row": 4,
+          "col": 0,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/c4d83889009e045abe52d2a307bed1250b096d4bbe65e34ea5c606e610583115.webp"
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/affbe7529524874c3d83934e743ddeeb0ce1289cfbcbb9352a9b8c67e42860fc.webp"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/5e549308043b9d2c440e32f1fb0a195acc16cb34e06db5697eae1d77717e0e19.webp"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/903bc392066dc6786ead7f6d26e715362be327085f2d042216ab82352c9122d9.webp"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/4f1309f34a090a0bb78c4f3c1ebf36eecbf9d51ef405d6bbf7303547b5b0296c.webp"
+        },
+        {
+          "row": 4,
+          "col": 5,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/51001c60d2dcaeb08d1e03ea20e8d33de0c30ae3618d38880fdfc558c80df2aa.webp"
+        },
+        {
+          "row": 4,
+          "col": 6,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/d8a43db990087097b90c97e249b6a44b37328b2a14c698d991a8cc2b5ba6fcef.webp"
+        },
+        {
+          "row": 4,
+          "col": 7,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/3fd7594ad130d0358146b72251f3ac80ad641c5947b9fcaa6ba3a20b5f305ff5.webp"
+        },
+        {
+          "row": 5,
+          "col": 0,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/eb365f93b7b67593d781bc590c66fa696690d43cbb8f80122e8ee49bebdbad89.webp"
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/92a1e709bee0834239538dca0df7670849179229296a5ff5efc0a3a346ae730a.webp"
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/92fb07817db0959b0fc4e6f9cb9c1306dbbbb734047adced488a8b465546080d.webp"
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/51508064dc863d38961641ee3c9a6eab641124b13c6bdd5e4236d56ff5721108.webp"
+        },
+        {
+          "row": 5,
+          "col": 4,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/585ebb32cfafbdec306a25a1b60c56cf48b03ad450e4ca8723474be2213b0a8e.webp"
+        },
+        {
+          "row": 5,
+          "col": 5,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/09c1e9ff3062adcc44ad2aea912d271ec8094d89b8da0afc1b9b8b276623c796.webp"
+        },
+        {
+          "row": 5,
+          "col": 6,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/18052f21203c4364a66f41f782ab3868d62d8debfae649772635f36096e69259.webp"
+        },
+        {
+          "row": 5,
+          "col": 7,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/d778c709331492fb47133d7ce7e4493ff0bae82d08798a823416f15d799bd86c.webp"
+        },
+        {
+          "row": 6,
+          "col": 0,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/f112396f4c88e6d9b5f7c2a62219c66723197cf247fc7d0d8e6ea55a06acab4b.webp"
+        },
+        {
+          "row": 6,
+          "col": 1,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/7a0de8bad38ee3f2f8fb6c2a69c206668743474b826a7abf7753f4fcfbf2f61d.webp"
+        },
+        {
+          "row": 6,
+          "col": 2,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/c11ba7dca46e926f53e21aaf82e9b536624db56a4e14468311765e53153af744.webp"
+        },
+        {
+          "row": 6,
+          "col": 3,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/960f49c4e4568bbfbf21af92eef16603d41693341f9ff342f0dd39d928fb1438.webp"
+        },
+        {
+          "row": 6,
+          "col": 4,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/b9b64e2c778108225fd84f10cda780d83d3370c490bcd868da5781b8deaa1549.webp"
+        },
+        {
+          "row": 6,
+          "col": 5,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/d34db81f6335c0e1fa0cdc3c9667c46d72bb54cd25eecb5050985451595b0b89.webp"
+        },
+        {
+          "row": 6,
+          "col": 6,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/5ff5b64dda32797195a73b4003b282a1de76904186f1f852f0c033c697493ff3.webp"
+        },
+        {
+          "row": 6,
+          "col": 7,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/b0feeba6c1f28ba1b1972eef4c7ab8f91da3ad4a11ea4ed0838e6cbd8825a0a7.webp"
+        },
+        {
+          "row": 7,
+          "col": 0,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/41007e34bfe976d36a6245066fae9662ab2fc5ddbfe106cf902e9127cc9d2751.webp"
+        },
+        {
+          "row": 7,
+          "col": 1,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/97a1a4d074e237a55a7cd47db2f37b8ac08b1dde9f85b536f0de6fe44df6a115.webp"
+        },
+        {
+          "row": 7,
+          "col": 2,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/8e10f9d85a6f90c4b2ba0edc81147fbb12bf859e8e98d5bee88f0debbb9f47cc.webp"
+        },
+        {
+          "row": 7,
+          "col": 3,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/d173c953fdffca2c1457bc24ff76b1e8e2f1b66a73da7b4ab27f9c01b47b03b5.webp"
+        },
+        {
+          "row": 7,
+          "col": 4,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/2a2d1533fd51b41d787285c672c93c9d6f4822bfbccaa8e5388b35836bc4e8b8.webp"
+        },
+        {
+          "row": 7,
+          "col": 5,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/5e8902b0cc1a7cc01d3f01fcf2ec46b7189f8f4516baa7fa72ec7afe2a01c56b.webp"
+        },
+        {
+          "row": 7,
+          "col": 6,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/5f677311e33035574c5ccf583262bdaa9349e9afd606434373a916817804c960.webp"
+        },
+        {
+          "row": 7,
+          "col": 7,
+          "width": 1024,
+          "height": 1024,
+          "image": "map_textures/3047460433610e1d793896cd9051eba6b85496031d0a5373bd9edd05cc0a3f14.webp"
+        }
+      ],
       "waypoints": [
         {
           "id": 1000001,
-          "name": "狼嚎平原·星脉节点",
-          "category": "transfer_node",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 200128,
           "world": [
             -227.322,
             137.31,
             -602.819
           ],
-          "pixel": [
-            3166.32,
-            6275.93
-          ],
-          "label_ja": "遠吠え平原・星脈ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+          "category": "transfer_node",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
         },
         {
           "id": 1000002,
-          "name": "倚风林地·星脉节点",
-          "category": "transfer_node",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 200129,
           "world": [
             294.741,
             144.767,
             -347.958
           ],
-          "pixel": [
-            5202.86,
-            5281.73
-          ],
-          "label_ja": "風導の森・星脈ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+          "category": "transfer_node",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
         },
         {
           "id": 1000003,
-          "name": "雾叶密林·星脉节点",
-          "category": "transfer_node",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 200130,
           "world": [
             -396.04,
             166.21,
             -57.11
           ],
-          "pixel": [
-            2508.16,
-            4147.14
-          ],
-          "label_ja": "霧隠れの森・星脈ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+          "category": "transfer_node",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
         },
         {
           "id": 1000004,
-          "name": "缘岩山地·星脉节点",
-          "category": "transfer_node",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 200131,
           "world": [
             443.442,
             105.171,
             -106.851
           ],
-          "pixel": [
-            5782.94,
-            4341.18
-          ],
-          "label_ja": "鷹の連峰・星脈ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+          "category": "transfer_node",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
         },
         {
           "id": 1000005,
-          "name": "迹影崖谷·星脉节点",
-          "category": "transfer_node",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 200738,
           "world": [
             -69.121,
             128.74,
             456.501
           ],
-          "pixel": [
-            3783.45,
-            2143.57
-          ],
-          "label_ja": "影蝕の崖・星脈ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+          "category": "transfer_node",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
         },
         {
           "id": 1000011,
-          "name": "灰石遗迹·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 201037,
           "world": [
             -355.96,
             105.639,
             -340.85
           ],
-          "pixel": [
-            2664.51,
-            5254
-          ],
-          "label_ja": "灰石遺跡・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
         },
         {
           "id": 1000012,
-          "name": "残迹深涧·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 201074,
           "world": [
             -19.07,
             121.356,
             -591.02
           ],
-          "pixel": [
-            3978.7,
-            6229.9
-          ],
-          "label_ja": "遺構の渓流・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
         },
         {
           "id": 1000013,
-          "name": "沐风小径·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 201075,
           "world": [
             103.171,
             151.099,
             -334.704
           ],
-          "pixel": [
-            4455.55,
-            5230.02
-          ],
-          "label_ja": "風浴び小道・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
         },
         {
           "id": 1000014,
-          "name": "风障山坞·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 201076,
           "world": [
             356.8,
             178.657,
             26.64
           ],
-          "pixel": [
-            5444.95,
-            3820.44
-          ],
-          "label_ja": "風障りの山砦・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
         },
         {
           "id": 1000015,
-          "name": "唤雷遗迹·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 201077,
           "world": [
             122.95,
             102.78,
             515.04
           ],
-          "pixel": [
-            4532.71,
-            1915.21
-          ],
-          "label_ja": "招雷の遺跡・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
         },
         {
           "id": 1000016,
-          "name": "帝那图姆·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 201078,
           "world": [
             -409.62,
             104.773,
             381.16
           ],
-          "pixel": [
-            2455.18,
-            2437.47
-          ],
-          "label_ja": "ティナトゥム・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
         },
         {
           "id": 1000017,
-          "name": "幽湾白陵·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 3600775,
           "world": [
             -47.93,
             109.443,
             733.08
           ],
-          "pixel": [
-            3866.12,
-            1064.65
-          ],
-          "label_ja": "幽湾の白き洞・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
         },
         {
           "id": 1000100,
-          "name": "夏露露村",
-          "category": "cross_map_transfer",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 201067,
           "world": [
             -124.6,
             200,
             -1016.9
           ],
-          "pixel": [
-            3567.03,
-            7891.24
-          ],
-          "label_ja": "シャルル村",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+          "category": "cross_map_transfer",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
         },
         {
           "id": 1000101,
-          "name": "弗利斯城邦",
-          "category": "cross_map_transfer",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 201035,
           "world": [
             289.65,
             204.378,
             -683.8
           ],
-          "pixel": [
-            5183,
-            6591.83
-          ],
-          "label_ja": "都市国家フリス",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+          "category": "cross_map_transfer",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
         },
         {
           "id": 100101,
-          "name": "日渡尘影·日渡塔遗迹",
-          "category": "abyss_tower",
-          "mark_type_name": "日度尘影·日渡塔遗迹",
-          "worldmap_id": 1500125,
           "world": [
             580.79,
             111.26,
             12.26
           ],
-          "pixel": [
-            6318.72,
-            3876.53
-          ],
-          "label_ja": "天道の余塵・天道の塔の遺跡"
+          "category": "abyss_tower"
         },
         {
           "id": 1001001,
-          "name": "巨刺凶鸟",
-          "category": "boss",
-          "mark_type_name": "强敌挑战",
-          "worldmap_id": 200509,
           "world": [
             207.2,
             275.31,
             168.6
           ],
-          "pixel": [
-            4861.37,
-            3266.66
-          ],
-          "label_ja": "スパイトホーン",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/d17589804ae0ec9d8ba08ba01476379caac67ec32ec94c3b64e6cbb83b662ad4.webp"
+          "category": "boss",
+          "icon_file": "map_textures/d17589804ae0ec9d8ba08ba01476379caac67ec32ec94c3b64e6cbb83b662ad4.webp"
         },
         {
           "id": 1001002,
-          "name": "铁鬃霸主",
-          "category": "boss",
-          "mark_type_name": "强敌挑战",
-          "worldmap_id": 200507,
           "world": [
             -154.11,
             103.613,
             -326.54
           ],
-          "pixel": [
-            3451.91,
-            5198.18
-          ],
-          "label_ja": "キングラーガ",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/b673aa4644865f3e94d17bd5e2fb403b9811cc8e917ba87b96f31cdfb5d612b0.webp"
+          "category": "boss",
+          "icon_file": "map_textures/b673aa4644865f3e94d17bd5e2fb403b9811cc8e917ba87b96f31cdfb5d612b0.webp"
         },
         {
           "id": 1001003,
-          "name": "角斗蜥",
-          "category": "boss",
-          "mark_type_name": "强敌挑战",
-          "worldmap_id": 200585,
           "world": [
             92.286,
             133.338,
             -477.743
           ],
-          "pixel": [
-            4413.09,
-            5788.01
-          ],
-          "label_ja": "ギガンシャウラ",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/edfdd565822e28f6e3c470ca366b0c259a732d6aa713ad472fcc2c0935e4dd6a.webp"
+          "category": "boss",
+          "icon_file": "map_textures/edfdd565822e28f6e3c470ca366b0c259a732d6aa713ad472fcc2c0935e4dd6a.webp"
         },
         {
           "id": 1001004,
-          "name": "森彩灵蝶",
-          "category": "boss",
-          "mark_type_name": "强敌挑战",
-          "worldmap_id": 200508,
           "world": [
             -301.52,
             157.443,
             167.34
           ],
-          "pixel": [
-            2876.87,
-            3271.57
-          ],
-          "label_ja": "モルフォーレ",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/b7cc3c06d691aedf20fe3aa233707718c01e731044f33e28a36ffcd889e47a91.webp"
+          "category": "boss",
+          "icon_file": "map_textures/b7cc3c06d691aedf20fe3aa233707718c01e731044f33e28a36ffcd889e47a91.webp"
         },
         {
           "id": 1001005,
-          "name": "怯影之翼",
-          "category": "boss",
-          "mark_type_name": "强敌挑战",
-          "worldmap_id": 200965,
           "world": [
             -700,
             101.538,
             196
           ],
-          "pixel": [
-            1322.42,
-            3159.77
-          ],
-          "label_ja": "ナイトフォール",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/99ce76b282dc9916fb39736f0d3401106829dbb3e94755b361b9af36efa7284b.webp"
-        }
-      ],
-      "tiles": [
-        {
-          "row": 0,
-          "col": 0,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\3f0fd349e0b0ab356d811eed72e1560bf92af32f13fc61993156b4f57e45b9bc.webp"
-        },
-        {
-          "row": 0,
-          "col": 1,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\0f3cefa46b2dd15f5691b527623a41654edaa6db9b9eda7c1ef36df4221b792d.webp"
-        },
-        {
-          "row": 0,
-          "col": 2,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\64ffec6462318aa633bac2f0c095aa1856d934e783b05ad3d1b4326a6e7d851f.webp"
-        },
-        {
-          "row": 0,
-          "col": 3,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\df00c60cccdd91735c30eab127b10f4cf1f36d08b009157b09ad3c5a0f757414.webp"
-        },
-        {
-          "row": 0,
-          "col": 4,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\8f94a4f4cc300f680a3978c844f43c21d09bd7d8598a20b084d0c6debb65584b.webp"
-        },
-        {
-          "row": 0,
-          "col": 5,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\65d077d10d6066928e1f0328ad396d991d117272ed40d05a80303045125ccc03.webp"
-        },
-        {
-          "row": 0,
-          "col": 6,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\17d7090f3fc01fbbc82906e3718f10c3e85340ccb6674e37ab234353e9383559.webp"
-        },
-        {
-          "row": 0,
-          "col": 7,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\61fff8b07309e47399bc1722e014893e0f99570f0540f0f9c02d5161fb4ed817.webp"
-        },
-        {
-          "row": 1,
-          "col": 0,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\991402f14e588385efb16cf61ec0acaa075b453aaabc330ef5351968e3d7aa6c.webp"
-        },
-        {
-          "row": 1,
-          "col": 1,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\e598534b6a67415137e1ebc2096b56f86a0b8cf9eb0ec4806ac003c17ac16d5b.webp"
-        },
-        {
-          "row": 1,
-          "col": 2,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\3ab7160750abac21e25284a75d19c85fdc1bf5cf84e3b1f3fcb83fc89e2c5fdc.webp"
-        },
-        {
-          "row": 1,
-          "col": 3,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\a14fcb36ace4cb08956fa2d3bb864f78d6d8e19e5bdbe3e1d0bafa36ab1a6ee3.webp"
-        },
-        {
-          "row": 1,
-          "col": 4,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\fc331a9f3b09ba6685b70735a3c65414f52fd6339c8842acb36174ccc2b1c17d.webp"
-        },
-        {
-          "row": 1,
-          "col": 5,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\3687b880034fc15439749f23c3bc06c08c0c5275deaa1de223daf4db69a15991.webp"
-        },
-        {
-          "row": 1,
-          "col": 6,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\d6bc6110b6d2339d3d1cc744e3d06e313b053bfce543754b49759ecfd015875e.webp"
-        },
-        {
-          "row": 1,
-          "col": 7,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\a002450d7b2b3c9ec468721fb144248dc63f32b5e7ab0a6a3eced99820379e0d.webp"
-        },
-        {
-          "row": 2,
-          "col": 0,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\f0819e52de8033f2fbf59abc7628d2040bab6d721f050a341eb2f4a242af151e.webp"
-        },
-        {
-          "row": 2,
-          "col": 1,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\b654f9ecef4e1ef8bf7028cf0900d4b03d3c09c3e7232acb3bc04110fe659249.webp"
-        },
-        {
-          "row": 2,
-          "col": 2,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\762e6a687a7b8d8a0768e96b4324429de7071876d52210351623180fe107c252.webp"
-        },
-        {
-          "row": 2,
-          "col": 3,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\a83ba78dca223c5f9e2e915e2460903a4f0d412f7e7bdfed44d6bbceeb2344e9.webp"
-        },
-        {
-          "row": 2,
-          "col": 4,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\355a6b9af817a0151b4dc9d5f022a7414f7a5873ee3ab306e0db02b1273e3a3d.webp"
-        },
-        {
-          "row": 2,
-          "col": 5,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\656f41e78b3e16b46bb7fc8e5c4284d951d037f2c298fd4180612ebe69643af3.webp"
-        },
-        {
-          "row": 2,
-          "col": 6,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\82b246728c436868aced2929d1da7f0d0c3b5e891e6bdad14e80c37957bb41fe.webp"
-        },
-        {
-          "row": 2,
-          "col": 7,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\958406237932d09b8ee802ab85613fc99612429f02ed85f4601b2100e31d7dfc.webp"
-        },
-        {
-          "row": 3,
-          "col": 0,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\3d27954c063e4af9f0d98ec04be36a2f9969c80ded2dd89987ec0ec8f170b97f.webp"
-        },
-        {
-          "row": 3,
-          "col": 1,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\08720cfd9dbce4fc290b029e3ad7060d415b8cc72ad8c33b8575bddb9082370d.webp"
-        },
-        {
-          "row": 3,
-          "col": 2,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\a2d4c53856e0a1cf1bc95a7e083e2bb5ef41130c06b9d396249302c32ea56b17.webp"
-        },
-        {
-          "row": 3,
-          "col": 3,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\279b635678d51541a221415f33b122babeaabad0d56442944730738414562a6d.webp"
-        },
-        {
-          "row": 3,
-          "col": 4,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\e1d2eb2a07e1d942d5ee4db9c9ab0aa786c57188e90c49f26737fb742d18600d.webp"
-        },
-        {
-          "row": 3,
-          "col": 5,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\b6f350987c2eb8f4e29fc5bdd6b44486593fed7b163e301439b922075d012f5b.webp"
-        },
-        {
-          "row": 3,
-          "col": 6,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\e2099ef409da094a158f91fa234e0d35d1ba0f3bdc1154ca929914f225401a55.webp"
-        },
-        {
-          "row": 3,
-          "col": 7,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\b12322d91e79da51b54ecc4dab3ced0627047831fafdf846b374f9afd85b9be2.webp"
-        },
-        {
-          "row": 4,
-          "col": 0,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\c4d83889009e045abe52d2a307bed1250b096d4bbe65e34ea5c606e610583115.webp"
-        },
-        {
-          "row": 4,
-          "col": 1,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\affbe7529524874c3d83934e743ddeeb0ce1289cfbcbb9352a9b8c67e42860fc.webp"
-        },
-        {
-          "row": 4,
-          "col": 2,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\5e549308043b9d2c440e32f1fb0a195acc16cb34e06db5697eae1d77717e0e19.webp"
-        },
-        {
-          "row": 4,
-          "col": 3,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\903bc392066dc6786ead7f6d26e715362be327085f2d042216ab82352c9122d9.webp"
-        },
-        {
-          "row": 4,
-          "col": 4,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\4f1309f34a090a0bb78c4f3c1ebf36eecbf9d51ef405d6bbf7303547b5b0296c.webp"
-        },
-        {
-          "row": 4,
-          "col": 5,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\51001c60d2dcaeb08d1e03ea20e8d33de0c30ae3618d38880fdfc558c80df2aa.webp"
-        },
-        {
-          "row": 4,
-          "col": 6,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\d8a43db990087097b90c97e249b6a44b37328b2a14c698d991a8cc2b5ba6fcef.webp"
-        },
-        {
-          "row": 4,
-          "col": 7,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\3fd7594ad130d0358146b72251f3ac80ad641c5947b9fcaa6ba3a20b5f305ff5.webp"
-        },
-        {
-          "row": 5,
-          "col": 0,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\eb365f93b7b67593d781bc590c66fa696690d43cbb8f80122e8ee49bebdbad89.webp"
-        },
-        {
-          "row": 5,
-          "col": 1,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\92a1e709bee0834239538dca0df7670849179229296a5ff5efc0a3a346ae730a.webp"
-        },
-        {
-          "row": 5,
-          "col": 2,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\92fb07817db0959b0fc4e6f9cb9c1306dbbbb734047adced488a8b465546080d.webp"
-        },
-        {
-          "row": 5,
-          "col": 3,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\51508064dc863d38961641ee3c9a6eab641124b13c6bdd5e4236d56ff5721108.webp"
-        },
-        {
-          "row": 5,
-          "col": 4,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\585ebb32cfafbdec306a25a1b60c56cf48b03ad450e4ca8723474be2213b0a8e.webp"
-        },
-        {
-          "row": 5,
-          "col": 5,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\09c1e9ff3062adcc44ad2aea912d271ec8094d89b8da0afc1b9b8b276623c796.webp"
-        },
-        {
-          "row": 5,
-          "col": 6,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\18052f21203c4364a66f41f782ab3868d62d8debfae649772635f36096e69259.webp"
-        },
-        {
-          "row": 5,
-          "col": 7,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\d778c709331492fb47133d7ce7e4493ff0bae82d08798a823416f15d799bd86c.webp"
-        },
-        {
-          "row": 6,
-          "col": 0,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\f112396f4c88e6d9b5f7c2a62219c66723197cf247fc7d0d8e6ea55a06acab4b.webp"
-        },
-        {
-          "row": 6,
-          "col": 1,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\7a0de8bad38ee3f2f8fb6c2a69c206668743474b826a7abf7753f4fcfbf2f61d.webp"
-        },
-        {
-          "row": 6,
-          "col": 2,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\c11ba7dca46e926f53e21aaf82e9b536624db56a4e14468311765e53153af744.webp"
-        },
-        {
-          "row": 6,
-          "col": 3,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\960f49c4e4568bbfbf21af92eef16603d41693341f9ff342f0dd39d928fb1438.webp"
-        },
-        {
-          "row": 6,
-          "col": 4,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\b9b64e2c778108225fd84f10cda780d83d3370c490bcd868da5781b8deaa1549.webp"
-        },
-        {
-          "row": 6,
-          "col": 5,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\d34db81f6335c0e1fa0cdc3c9667c46d72bb54cd25eecb5050985451595b0b89.webp"
-        },
-        {
-          "row": 6,
-          "col": 6,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\5ff5b64dda32797195a73b4003b282a1de76904186f1f852f0c033c697493ff3.webp"
-        },
-        {
-          "row": 6,
-          "col": 7,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\b0feeba6c1f28ba1b1972eef4c7ab8f91da3ad4a11ea4ed0838e6cbd8825a0a7.webp"
-        },
-        {
-          "row": 7,
-          "col": 0,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\41007e34bfe976d36a6245066fae9662ab2fc5ddbfe106cf902e9127cc9d2751.webp"
-        },
-        {
-          "row": 7,
-          "col": 1,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\97a1a4d074e237a55a7cd47db2f37b8ac08b1dde9f85b536f0de6fe44df6a115.webp"
-        },
-        {
-          "row": 7,
-          "col": 2,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\8e10f9d85a6f90c4b2ba0edc81147fbb12bf859e8e98d5bee88f0debbb9f47cc.webp"
-        },
-        {
-          "row": 7,
-          "col": 3,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\d173c953fdffca2c1457bc24ff76b1e8e2f1b66a73da7b4ab27f9c01b47b03b5.webp"
-        },
-        {
-          "row": 7,
-          "col": 4,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\2a2d1533fd51b41d787285c672c93c9d6f4822bfbccaa8e5388b35836bc4e8b8.webp"
-        },
-        {
-          "row": 7,
-          "col": 5,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\5e8902b0cc1a7cc01d3f01fcf2ec46b7189f8f4516baa7fa72ec7afe2a01c56b.webp"
-        },
-        {
-          "row": 7,
-          "col": 6,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\5f677311e33035574c5ccf583262bdaa9349e9afd606434373a916817804c960.webp"
-        },
-        {
-          "row": 7,
-          "col": 7,
-          "width": 1024,
-          "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\3047460433610e1d793896cd9051eba6b85496031d0a5373bd9edd05cc0a3f14.webp"
+          "category": "boss",
+          "icon_file": "map_textures/99ce76b282dc9916fb39736f0d3401106829dbb3e94755b361b9af36efa7284b.webp"
         }
       ]
     },
     {
-      "area_id": 101000,
       "scene_id": 101,
-      "name": "弗利斯城邦",
-      "width": 8192,
-      "height": 8192,
-      "reference_size": [
-        1536,
-        1536
-      ],
       "scene_size": [
         2500,
         2500
       ],
+      "width": 8192,
+      "height": 8192,
       "offset": [
         600,
         600
       ],
       "rotation": 0,
-      "image": "",
-      "waypoints": [
-        {
-          "id": 1010002,
-          "name": "融冬湖·星脉节点",
-          "category": "transfer_node",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 200280,
-          "world": [
-            430.802,
-            241.165,
-            1220.713
-          ],
-          "pixel": [
-            3541.57,
-            2062.05
-          ],
-          "label_ja": "メルトレイク・星脈ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
-        },
-        {
-          "id": 1010003,
-          "name": "弗利斯城·星脉节点",
-          "category": "transfer_node",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 200283,
-          "world": [
-            240.78,
-            246.7,
-            811.93
-          ],
-          "pixel": [
-            2918.91,
-            3401.55
-          ],
-          "label_ja": "フリス市街・星脈ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
-        },
-        {
-          "id": 1010004,
-          "name": "迷迹森林·星脉节点",
-          "category": "transfer_node",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 200370,
-          "world": [
-            97.63,
-            254.27,
-            313.72
-          ],
-          "pixel": [
-            2449.83,
-            5034.08
-          ],
-          "label_ja": "迷跡の森・星脈ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
-        },
-        {
-          "id": 1010005,
-          "name": "终战之痕·星脉节点",
-          "category": "transfer_node",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 200371,
-          "world": [
-            648.8,
-            243.911,
-            90.41
-          ],
-          "pixel": [
-            4255.91,
-            5765.82
-          ],
-          "label_ja": "戦禍の痕・星脈ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
-        },
-        {
-          "id": 1010001,
-          "name": "贡多洛镇·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 400282,
-          "world": [
-            648.93,
-            204.56,
-            574.6
-          ],
-          "pixel": [
-            4256.33,
-            4179.23
-          ],
-          "label_ja": "ゴンドーロ・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
-        },
-        {
-          "id": 1010006,
-          "name": "护林员之家·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 400283,
-          "world": [
-            19.893,
-            241.688,
-            1227.058
-          ],
-          "pixel": [
-            2195.11,
-            2041.26
-          ],
-          "label_ja": "森番の家・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
-        },
-        {
-          "id": 1010007,
-          "name": "缤纷巡游团·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 400284,
-          "world": [
-            -33.876,
-            235.667,
-            630.741
-          ],
-          "pixel": [
-            2018.92,
-            3995.27
-          ],
-          "label_ja": "カラフルパレード団・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
-        },
-        {
-          "id": 1010008,
-          "name": "花林幽境·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 400285,
-          "world": [
-            -144.141,
-            249.391,
-            89.094
-          ],
-          "pixel": [
-            1657.6,
-            5770.14
-          ],
-          "label_ja": "花林の幽境・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
-        },
-        {
-          "id": 1010009,
-          "name": "壬阳关·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 400286,
-          "world": [
-            916.795,
-            245.178,
-            -115.852
-          ],
-          "pixel": [
-            5134.07,
-            6441.7
-          ],
-          "label_ja": "壬陽関・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
-        },
-        {
-          "id": 1010010,
-          "name": "执言者祭坛·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 400287,
-          "world": [
-            676.504,
-            289.595,
-            1092.358
-          ],
-          "pixel": [
-            4346.69,
-            2482.64
-          ],
-          "label_ja": "託言の祭壇・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
-        },
-        {
-          "id": 1010011,
-          "name": "融冬飞瀑·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 400288,
-          "world": [
-            395.66,
-            241.999,
-            1454.79
-          ],
-          "pixel": [
-            3426.42,
-            1295.02
-          ],
-          "label_ja": "メルトレイクの瀑布・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
-        },
-        {
-          "id": 1010012,
-          "name": "瀑布湖·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 400289,
-          "world": [
-            368.742,
-            235.132,
-            -155.982
-          ],
-          "pixel": [
-            3338.21,
-            6573.2
-          ],
-          "label_ja": "カスカード湖・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
-        },
-        {
-          "id": 1010014,
-          "name": "丰饶谷地·简易节点",
-          "category": "sub_transfer_node",
-          "mark_type_name": "简易节点",
-          "worldmap_id": 2500143,
-          "world": [
-            -133.79,
-            326.584,
-            1077.22
-          ],
-          "pixel": [
-            1691.52,
-            2532.25
-          ],
-          "label_ja": "ハーベストバレー・簡易ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
-        },
-        {
-          "id": 1010013,
-          "name": "委托·弗利斯城邦",
-          "category": "commission",
-          "mark_type_name": "地区委托",
-          "worldmap_id": 400399,
-          "world": [
-            259.77,
-            242.71,
-            778.623
-          ],
-          "pixel": [
-            2981.13,
-            3510.69
-          ],
-          "label_ja": "依頼・都市国家フリス",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/bde474118e319095cdb47400a413f40e83e4e89444799cec0b26adb07b10a845.webp"
-        },
-        {
-          "id": 1011001,
-          "name": "雷冠牦",
-          "category": "boss",
-          "mark_type_name": "强敌挑战",
-          "worldmap_id": 200293,
-          "world": [
-            980.685,
-            176.24,
-            1595.889
-          ],
-          "pixel": [
-            5343.43,
-            832.67
-          ],
-          "label_ja": "ライカウモ",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/e057474f0d2904da27e0c6a310de71fa733c38db468a4769e8ca8e587de28c44.webp"
-        },
-        {
-          "id": 1011004,
-          "name": "炎鬃霸主",
-          "category": "boss",
-          "mark_type_name": "强敌挑战",
-          "worldmap_id": 200397,
-          "world": [
-            551.7,
-            232.71,
-            115.1
-          ],
-          "pixel": [
-            3937.73,
-            5684.92
-          ],
-          "label_ja": "フレイムラーガ",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/aab7da607c0374d7f361ec746623f5b6eb1d0f710a5a143cdedc356d533b9303.webp"
-        },
-        {
-          "id": 1011002,
-          "name": "幻域兽·柯瑞夏",
-          "category": "mythical_boss",
-          "mark_type_name": "幻域兽挑战",
-          "worldmap_id": 200408,
-          "world": [
-            347.4,
-            210.278,
-            435.09
-          ],
-          "pixel": [
-            3268.28,
-            4636.38
-          ],
-          "label_ja": "セレーシャ",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/94d2f6820fccf6b2b924c87a51283bca0ab166040ee746e67f99a5ed7b512881.webp"
-        },
-        {
-          "id": 1011003,
-          "name": "幻域兽·阿玛尔蒂亚",
-          "category": "mythical_boss",
-          "mark_type_name": "幻域兽挑战",
-          "worldmap_id": 200409,
-          "world": [
-            1344.2,
-            171.589,
-            1415.5
-          ],
-          "pixel": [
-            6534.59,
-            1423.77
-          ],
-          "label_ja": "アマルテイア",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/aceecd7d14aa6449e53b200d161565a91832558ac0fb62590218969d1d907095.webp"
-        }
-      ],
       "tiles": [
         {
           "row": 0,
           "col": 0,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\aee77dacee97a46ab925e8de0f77845cf73ee9f2f5c92f0f8aeb410f425632a7.webp"
+          "image": "map_textures/aee77dacee97a46ab925e8de0f77845cf73ee9f2f5c92f0f8aeb410f425632a7.webp"
         },
         {
           "row": 0,
           "col": 1,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\6dcbd8039374cef338c424defe7d47e1b0c49a63f68cc85555547b6fbb787c77.webp"
+          "image": "map_textures/6dcbd8039374cef338c424defe7d47e1b0c49a63f68cc85555547b6fbb787c77.webp"
         },
         {
           "row": 0,
           "col": 2,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\4aacde6f71dd5024aec504c54d8e7ecda07b11f22559e4acb52d96ac5d3d62ed.webp"
+          "image": "map_textures/4aacde6f71dd5024aec504c54d8e7ecda07b11f22559e4acb52d96ac5d3d62ed.webp"
         },
         {
           "row": 0,
           "col": 3,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\74e152325a2681bbcabbabce67cfe67e599f7918beec0e88fc84a10972b68ed3.webp"
+          "image": "map_textures/74e152325a2681bbcabbabce67cfe67e599f7918beec0e88fc84a10972b68ed3.webp"
         },
         {
           "row": 0,
           "col": 4,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\7cfdb1cda20ddcb271a621794ef5dd8a81cd9a6d54b5adbc3648d3439bb9c83a.webp"
+          "image": "map_textures/7cfdb1cda20ddcb271a621794ef5dd8a81cd9a6d54b5adbc3648d3439bb9c83a.webp"
         },
         {
           "row": 0,
           "col": 5,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\d7a03d10b88ff025b3bca774e78c121774351d5979661739a9bacf26300d728e.webp"
+          "image": "map_textures/d7a03d10b88ff025b3bca774e78c121774351d5979661739a9bacf26300d728e.webp"
         },
         {
           "row": 0,
           "col": 6,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\9029b44ff67228505c575f413fc487ced41781b1cc0c13fcda7a47396f7634d7.webp"
+          "image": "map_textures/9029b44ff67228505c575f413fc487ced41781b1cc0c13fcda7a47396f7634d7.webp"
         },
         {
           "row": 0,
           "col": 7,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\2de54c71760a22d7f84d6755adde6eeffc32e40b2adfb0a37de203a8ac66c233.webp"
+          "image": "map_textures/2de54c71760a22d7f84d6755adde6eeffc32e40b2adfb0a37de203a8ac66c233.webp"
         },
         {
           "row": 1,
           "col": 0,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\633458cb866f325fc67a82fa475d383c0994c5d3afcea110f2eadf53e572ef0f.webp"
+          "image": "map_textures/633458cb866f325fc67a82fa475d383c0994c5d3afcea110f2eadf53e572ef0f.webp"
         },
         {
           "row": 1,
           "col": 1,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\f2da14c465a7766e58f3aef8523753c7b2cab67487c5859c6d224757248c571c.webp"
+          "image": "map_textures/f2da14c465a7766e58f3aef8523753c7b2cab67487c5859c6d224757248c571c.webp"
         },
         {
           "row": 1,
           "col": 2,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\37cae08424dbe1841e3c4e86fa8ba164b68bd4c2791a0c36b85ad1ff4897d1ef.webp"
+          "image": "map_textures/37cae08424dbe1841e3c4e86fa8ba164b68bd4c2791a0c36b85ad1ff4897d1ef.webp"
         },
         {
           "row": 1,
           "col": 3,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\eed3305931286c440a1b6fafb9b99fdc70e99e21525ed39eb68f47ca607ece8f.webp"
+          "image": "map_textures/eed3305931286c440a1b6fafb9b99fdc70e99e21525ed39eb68f47ca607ece8f.webp"
         },
         {
           "row": 1,
           "col": 4,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\e067a0e17c801e87a905def47868ff9a08a1c865e3e892d6cda3a10db9a74a14.webp"
+          "image": "map_textures/e067a0e17c801e87a905def47868ff9a08a1c865e3e892d6cda3a10db9a74a14.webp"
         },
         {
           "row": 1,
           "col": 5,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\4475e44494dea728edef0c823b07f4f503d70015d232393715bb0148a2a4c961.webp"
+          "image": "map_textures/4475e44494dea728edef0c823b07f4f503d70015d232393715bb0148a2a4c961.webp"
         },
         {
           "row": 1,
           "col": 6,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\dfa4808bdaedb834ddead20d7762da2496180d16b61c40eb7c5142e4f254fbcb.webp"
+          "image": "map_textures/dfa4808bdaedb834ddead20d7762da2496180d16b61c40eb7c5142e4f254fbcb.webp"
         },
         {
           "row": 1,
           "col": 7,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\6ff5f8f5e0157ebd5cff11157fb81db4b6d8f9be4dfbfa388e7bc5699c727ba6.webp"
+          "image": "map_textures/6ff5f8f5e0157ebd5cff11157fb81db4b6d8f9be4dfbfa388e7bc5699c727ba6.webp"
         },
         {
           "row": 2,
           "col": 0,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\9bcfa06afee7b4139543f24a8ab1b932fdca6a9deec1c326271db53164b6b57d.webp"
+          "image": "map_textures/9bcfa06afee7b4139543f24a8ab1b932fdca6a9deec1c326271db53164b6b57d.webp"
         },
         {
           "row": 2,
           "col": 1,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\cc413839c56e2273f1d135f8c183a124a76c924e2aa2af5ce1d0ace82d63bb04.webp"
+          "image": "map_textures/cc413839c56e2273f1d135f8c183a124a76c924e2aa2af5ce1d0ace82d63bb04.webp"
         },
         {
           "row": 2,
           "col": 2,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\db9e60dfbc3da5d41684ef3509d29c48f3dc15c0a42458ebd8aac611b45aa150.webp"
+          "image": "map_textures/db9e60dfbc3da5d41684ef3509d29c48f3dc15c0a42458ebd8aac611b45aa150.webp"
         },
         {
           "row": 2,
           "col": 3,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\9077ed7721b8416619ac7349b7e27cb8094f2220cefbc5925916b58105111c00.webp"
+          "image": "map_textures/9077ed7721b8416619ac7349b7e27cb8094f2220cefbc5925916b58105111c00.webp"
         },
         {
           "row": 2,
           "col": 4,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\1b108aaba99c3bb343df751fe19523f250bd39eca89339b1c8ee466fb4668d1b.webp"
+          "image": "map_textures/1b108aaba99c3bb343df751fe19523f250bd39eca89339b1c8ee466fb4668d1b.webp"
         },
         {
           "row": 2,
           "col": 5,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\e4bc44b25bf76a9ba034d29dc5c3cbe0e32d743ad27239b51df237b14f9a1edd.webp"
+          "image": "map_textures/e4bc44b25bf76a9ba034d29dc5c3cbe0e32d743ad27239b51df237b14f9a1edd.webp"
         },
         {
           "row": 2,
           "col": 6,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\283672d51b89436dd843aa35cf5cca9417eea0a8f1f93a4558424ee5d3817fcf.webp"
+          "image": "map_textures/283672d51b89436dd843aa35cf5cca9417eea0a8f1f93a4558424ee5d3817fcf.webp"
         },
         {
           "row": 2,
           "col": 7,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\0458c2cb2cee8a2689ff04462cbf1726cb0d404f5da9aa14d4ec70dfcd194376.webp"
+          "image": "map_textures/0458c2cb2cee8a2689ff04462cbf1726cb0d404f5da9aa14d4ec70dfcd194376.webp"
         },
         {
           "row": 3,
           "col": 0,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\e18b7e65c5229f305dd7a345b8169340f8a8590a80fbb4ea66de984e58b4511f.webp"
+          "image": "map_textures/e18b7e65c5229f305dd7a345b8169340f8a8590a80fbb4ea66de984e58b4511f.webp"
         },
         {
           "row": 3,
           "col": 1,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\63b6a52c5a86dba24e8c822a4788388d49a2a218f878048046c6ebab19b79dbd.webp"
+          "image": "map_textures/63b6a52c5a86dba24e8c822a4788388d49a2a218f878048046c6ebab19b79dbd.webp"
         },
         {
           "row": 3,
           "col": 2,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\da28c666bb725b0df16b3566cfb08acaf83e76073161843f29db93cbd97481af.webp"
+          "image": "map_textures/da28c666bb725b0df16b3566cfb08acaf83e76073161843f29db93cbd97481af.webp"
         },
         {
           "row": 3,
           "col": 3,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\0ffcbb1708ea1e33e91082383dfa1c7ac08d03e3827f21259172c612a158bd3a.webp"
+          "image": "map_textures/0ffcbb1708ea1e33e91082383dfa1c7ac08d03e3827f21259172c612a158bd3a.webp"
         },
         {
           "row": 3,
           "col": 4,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\68776a8686b27c9e33d56051b99cd3a1514adfcc0ef2ede351986896cb82dc15.webp"
+          "image": "map_textures/68776a8686b27c9e33d56051b99cd3a1514adfcc0ef2ede351986896cb82dc15.webp"
         },
         {
           "row": 3,
           "col": 5,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\3a60b03073ed6a782c8769bf71c380fa8d13a4705e105884ede216bedd174e7b.webp"
+          "image": "map_textures/3a60b03073ed6a782c8769bf71c380fa8d13a4705e105884ede216bedd174e7b.webp"
         },
         {
           "row": 3,
           "col": 6,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\815b8b389dc20b18f4e24035ba94230396be2ffa92b33c8054e2e41ca8310a8a.webp"
+          "image": "map_textures/815b8b389dc20b18f4e24035ba94230396be2ffa92b33c8054e2e41ca8310a8a.webp"
         },
         {
           "row": 3,
           "col": 7,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\109bb6aa6ff7ce940d161fef8f7dad2e968144cd634aac8a19a8df584f3a60c8.webp"
+          "image": "map_textures/109bb6aa6ff7ce940d161fef8f7dad2e968144cd634aac8a19a8df584f3a60c8.webp"
         },
         {
           "row": 4,
           "col": 0,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\9181c8e6882be3035860ff32d0b828e24c57f29c98907b60d7bdc09ff9dee0ac.webp"
+          "image": "map_textures/9181c8e6882be3035860ff32d0b828e24c57f29c98907b60d7bdc09ff9dee0ac.webp"
         },
         {
           "row": 4,
           "col": 1,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\8cbb214f8f6a20768ed87f2b6ca86a2dd7fffcae01ee8340f4708f3e43d6041e.webp"
+          "image": "map_textures/8cbb214f8f6a20768ed87f2b6ca86a2dd7fffcae01ee8340f4708f3e43d6041e.webp"
         },
         {
           "row": 4,
           "col": 2,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\075655ca22b4cdd14cff9eccc1d9d03db66285379b96a51733471704c95ba06c.webp"
+          "image": "map_textures/075655ca22b4cdd14cff9eccc1d9d03db66285379b96a51733471704c95ba06c.webp"
         },
         {
           "row": 4,
           "col": 3,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\6c804db5d1974e57ebafcbba911cdb0df8b7d2d38da5d48fe0bfcd2cf4f17932.webp"
+          "image": "map_textures/6c804db5d1974e57ebafcbba911cdb0df8b7d2d38da5d48fe0bfcd2cf4f17932.webp"
         },
         {
           "row": 4,
           "col": 4,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\f25b32cd441e14291ae8f9faa515f15d5a40d9fe6a37e89ce75ee9cd2c37320e.webp"
+          "image": "map_textures/f25b32cd441e14291ae8f9faa515f15d5a40d9fe6a37e89ce75ee9cd2c37320e.webp"
         },
         {
           "row": 4,
           "col": 5,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\37151328906a9c5f71372b717e944f01c99c74661d84a00bf99a3ab1951eab82.webp"
+          "image": "map_textures/37151328906a9c5f71372b717e944f01c99c74661d84a00bf99a3ab1951eab82.webp"
         },
         {
           "row": 4,
           "col": 6,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\de7ef51f7b770f021fc6d288b6d52867a6a826ad1d1ecef85cc5a643ed813d89.webp"
+          "image": "map_textures/de7ef51f7b770f021fc6d288b6d52867a6a826ad1d1ecef85cc5a643ed813d89.webp"
         },
         {
           "row": 4,
           "col": 7,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\deeeeb142408f47d11982c12c52136af1bcf918716160e66d8640ad3694e0c7f.webp"
+          "image": "map_textures/deeeeb142408f47d11982c12c52136af1bcf918716160e66d8640ad3694e0c7f.webp"
         },
         {
           "row": 5,
           "col": 0,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\c403acdd49b365ce371196d68d2c4cea7db6e7c03a157ee587a87890a69fe048.webp"
+          "image": "map_textures/c403acdd49b365ce371196d68d2c4cea7db6e7c03a157ee587a87890a69fe048.webp"
         },
         {
           "row": 5,
           "col": 1,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\2d179156f2ecde42ad72a502d24dc133019c2488058c90c96f66ea6b3e75d82b.webp"
+          "image": "map_textures/2d179156f2ecde42ad72a502d24dc133019c2488058c90c96f66ea6b3e75d82b.webp"
         },
         {
           "row": 5,
           "col": 2,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\a12d225df6f04155f0f629794ea2b082df7be646cbc7f1d67c189daba63350a1.webp"
+          "image": "map_textures/a12d225df6f04155f0f629794ea2b082df7be646cbc7f1d67c189daba63350a1.webp"
         },
         {
           "row": 5,
           "col": 3,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\760f170f42de4c2a4d7ce93a3507104a280b66c3b77c56b3f1675841b6bcaa92.webp"
+          "image": "map_textures/760f170f42de4c2a4d7ce93a3507104a280b66c3b77c56b3f1675841b6bcaa92.webp"
         },
         {
           "row": 5,
           "col": 4,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\cef817cacc2b0fae3f96446d768b1ba1929cefd58dfb332e0625bd88a591c4ea.webp"
+          "image": "map_textures/cef817cacc2b0fae3f96446d768b1ba1929cefd58dfb332e0625bd88a591c4ea.webp"
         },
         {
           "row": 5,
           "col": 5,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\28d7873b41e6e661f10d14e0cf25cc1640500c27d9d8380bd8b90fb1207762bf.webp"
+          "image": "map_textures/28d7873b41e6e661f10d14e0cf25cc1640500c27d9d8380bd8b90fb1207762bf.webp"
         },
         {
           "row": 5,
           "col": 6,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\f9d2e2b58feee7d84f0123d44c01a4882df949c39bc51f0daf59a7d356d1d293.webp"
+          "image": "map_textures/f9d2e2b58feee7d84f0123d44c01a4882df949c39bc51f0daf59a7d356d1d293.webp"
         },
         {
           "row": 5,
           "col": 7,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\1f18ff12a23f6b11ff222e7c08b38bb38aa002c9ba21b41cfe9cfbeafd78a74b.webp"
+          "image": "map_textures/1f18ff12a23f6b11ff222e7c08b38bb38aa002c9ba21b41cfe9cfbeafd78a74b.webp"
         },
         {
           "row": 6,
           "col": 0,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\5291f66731d1d62749cee9cc7441277beb0a0f17accd3519b4425472141729b8.webp"
+          "image": "map_textures/5291f66731d1d62749cee9cc7441277beb0a0f17accd3519b4425472141729b8.webp"
         },
         {
           "row": 6,
           "col": 1,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\cb9348c8acd3e3bb9061dfa48865efad01b87dc22edba6eaae8c63fa6da895f0.webp"
+          "image": "map_textures/cb9348c8acd3e3bb9061dfa48865efad01b87dc22edba6eaae8c63fa6da895f0.webp"
         },
         {
           "row": 6,
           "col": 2,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\8798e533b0be726142f9dc11f06d49c37f467cd3ee3cfe606193a449474e4915.webp"
+          "image": "map_textures/8798e533b0be726142f9dc11f06d49c37f467cd3ee3cfe606193a449474e4915.webp"
         },
         {
           "row": 6,
           "col": 3,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\40eb08479dfe2bf52b5b341253dbb3eff0ab5fd37ebaf109e24aa10e78691d55.webp"
+          "image": "map_textures/40eb08479dfe2bf52b5b341253dbb3eff0ab5fd37ebaf109e24aa10e78691d55.webp"
         },
         {
           "row": 6,
           "col": 4,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\86979b9916dbc9a98c90502a32c292dede2f7df0ec0a3e67805d20e3e2d03c26.webp"
+          "image": "map_textures/86979b9916dbc9a98c90502a32c292dede2f7df0ec0a3e67805d20e3e2d03c26.webp"
         },
         {
           "row": 6,
           "col": 5,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\8265d471deca2a68a43c484e8a159a34d84a41cebe93a4a663393b16d0b2fec0.webp"
+          "image": "map_textures/8265d471deca2a68a43c484e8a159a34d84a41cebe93a4a663393b16d0b2fec0.webp"
         },
         {
           "row": 6,
           "col": 6,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\984238f83f98067c11fdf23f5754685ffd3b687b94ad3a2976deeb36adbef66e.webp"
+          "image": "map_textures/984238f83f98067c11fdf23f5754685ffd3b687b94ad3a2976deeb36adbef66e.webp"
         },
         {
           "row": 6,
           "col": 7,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\980569ea6c04b2ceb4c8045da55fd466afc0b8e8c8ce5bd6f346417cb1d2b6fc.webp"
+          "image": "map_textures/980569ea6c04b2ceb4c8045da55fd466afc0b8e8c8ce5bd6f346417cb1d2b6fc.webp"
         },
         {
           "row": 7,
           "col": 0,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\c4c40040b13f0e9eec20a4b407eb6b9f230a10190789ac92564e4e912aad9b8f.webp"
+          "image": "map_textures/c4c40040b13f0e9eec20a4b407eb6b9f230a10190789ac92564e4e912aad9b8f.webp"
         },
         {
           "row": 7,
           "col": 1,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\0d12564e05ffc33908ef8459cd89bc2304dea6d51c465245010a416400a50e70.webp"
+          "image": "map_textures/0d12564e05ffc33908ef8459cd89bc2304dea6d51c465245010a416400a50e70.webp"
         },
         {
           "row": 7,
           "col": 2,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\6da77a81edac83291e72d0c8cc8a5a92b1187951542dc1d46dcaa3ecced1c60f.webp"
+          "image": "map_textures/6da77a81edac83291e72d0c8cc8a5a92b1187951542dc1d46dcaa3ecced1c60f.webp"
         },
         {
           "row": 7,
           "col": 3,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\85a271af483d7bbee0df7d94cde47e0213c9a3d15a0b7d6534c9c4f8f15b58b9.webp"
+          "image": "map_textures/85a271af483d7bbee0df7d94cde47e0213c9a3d15a0b7d6534c9c4f8f15b58b9.webp"
         },
         {
           "row": 7,
           "col": 4,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\cd35c20e2598713631c17b21d3ace23e959ae85794c9fe83658ae4050e851a82.webp"
+          "image": "map_textures/cd35c20e2598713631c17b21d3ace23e959ae85794c9fe83658ae4050e851a82.webp"
         },
         {
           "row": 7,
           "col": 5,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\8270076c3e0bc6819a0e2e86cd1346c7fcca049424f5321d1ac6bd4026748ceb.webp"
+          "image": "map_textures/8270076c3e0bc6819a0e2e86cd1346c7fcca049424f5321d1ac6bd4026748ceb.webp"
         },
         {
           "row": 7,
           "col": 6,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\edbeebcc053765885af896af3e6f6c6bd7eabc2116071a32d9120a086d3923a7.webp"
+          "image": "map_textures/edbeebcc053765885af896af3e6f6c6bd7eabc2116071a32d9120a086d3923a7.webp"
         },
         {
           "row": 7,
           "col": 7,
           "width": 1024,
           "height": 1024,
-          "image": "D:\\projects\\AzurPromiliaKiboDetector\\assets/local\\AzurPromiliaData\\apc\\map_textures\\4c1963b38884f6eebffcdaec0552ec5257ce1286c53fcc7b7dd95c5cda2a2c2d.webp"
+          "image": "map_textures/4c1963b38884f6eebffcdaec0552ec5257ce1286c53fcc7b7dd95c5cda2a2c2d.webp"
+        }
+      ],
+      "waypoints": [
+        {
+          "id": 1010002,
+          "world": [
+            430.802,
+            241.165,
+            1220.713
+          ],
+          "category": "transfer_node",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+        },
+        {
+          "id": 1010003,
+          "world": [
+            240.78,
+            246.7,
+            811.93
+          ],
+          "category": "transfer_node",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+        },
+        {
+          "id": 1010004,
+          "world": [
+            97.63,
+            254.27,
+            313.72
+          ],
+          "category": "transfer_node",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+        },
+        {
+          "id": 1010005,
+          "world": [
+            648.8,
+            243.911,
+            90.41
+          ],
+          "category": "transfer_node",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+        },
+        {
+          "id": 1010001,
+          "world": [
+            648.93,
+            204.56,
+            574.6
+          ],
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+        },
+        {
+          "id": 1010006,
+          "world": [
+            19.893,
+            241.688,
+            1227.058
+          ],
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+        },
+        {
+          "id": 1010007,
+          "world": [
+            -33.876,
+            235.667,
+            630.741
+          ],
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+        },
+        {
+          "id": 1010008,
+          "world": [
+            -144.141,
+            249.391,
+            89.094
+          ],
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+        },
+        {
+          "id": 1010009,
+          "world": [
+            916.795,
+            245.178,
+            -115.852
+          ],
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+        },
+        {
+          "id": 1010010,
+          "world": [
+            676.504,
+            289.595,
+            1092.358
+          ],
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+        },
+        {
+          "id": 1010011,
+          "world": [
+            395.66,
+            241.999,
+            1454.79
+          ],
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+        },
+        {
+          "id": 1010012,
+          "world": [
+            368.742,
+            235.132,
+            -155.982
+          ],
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+        },
+        {
+          "id": 1010014,
+          "world": [
+            -133.79,
+            326.584,
+            1077.22
+          ],
+          "category": "sub_transfer_node",
+          "icon_file": "map_textures/6a6ef3fa3aa6896b486405ccde8735e550603266a97b573bb26e5c8d1dea58f5.webp"
+        },
+        {
+          "id": 1010013,
+          "world": [
+            259.77,
+            242.71,
+            778.623
+          ],
+          "category": "commission",
+          "icon_file": "map_textures/bde474118e319095cdb47400a413f40e83e4e89444799cec0b26adb07b10a845.webp"
+        },
+        {
+          "id": 1011001,
+          "world": [
+            980.685,
+            176.24,
+            1595.889
+          ],
+          "category": "boss",
+          "icon_file": "map_textures/e057474f0d2904da27e0c6a310de71fa733c38db468a4769e8ca8e587de28c44.webp"
+        },
+        {
+          "id": 1011004,
+          "world": [
+            551.7,
+            232.71,
+            115.1
+          ],
+          "category": "boss",
+          "icon_file": "map_textures/aab7da607c0374d7f361ec746623f5b6eb1d0f710a5a143cdedc356d533b9303.webp"
+        },
+        {
+          "id": 1011002,
+          "world": [
+            347.4,
+            210.278,
+            435.09
+          ],
+          "category": "mythical_boss",
+          "icon_file": "map_textures/94d2f6820fccf6b2b924c87a51283bca0ab166040ee746e67f99a5ed7b512881.webp"
+        },
+        {
+          "id": 1011003,
+          "world": [
+            1344.2,
+            171.589,
+            1415.5
+          ],
+          "category": "mythical_boss",
+          "icon_file": "map_textures/aceecd7d14aa6449e53b200d161565a91832558ac0fb62590218969d1d907095.webp"
         }
       ]
     },
     {
-      "area_id": 200000,
       "scene_id": 200,
-      "name": "夏露露村",
-      "width": 2048,
-      "height": 2048,
-      "reference_size": [
-        1536,
-        1536
-      ],
       "scene_size": [
         350,
         350
       ],
+      "width": 2048,
+      "height": 2048,
       "offset": [
         20,
         -2.2894
       ],
       "rotation": 180,
-      "image": "",
+      "tiles": [],
       "waypoints": [
         {
           "id": 2000001,
-          "name": "夏露露村·星脉节点",
-          "category": "transfer_node",
-          "mark_type_name": "星脉节点",
-          "worldmap_id": 200006,
           "world": [
             -29.11,
             22.51,
             -61.35
           ],
-          "pixel": [
-            1311.36,
-            678.41
-          ],
-          "label_ja": "シャルル村・星脈ノード",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
+          "category": "transfer_node",
+          "icon_file": "map_textures/74779c4b4ecf0d208b3a6abb456c4130538eae40ffd553200ec245a11cc0e7f1.webp"
         },
         {
           "id": 2005003,
-          "name": "委托·夏露露村",
-          "category": "commission",
-          "mark_type_name": "地区委托",
-          "worldmap_id": 200008,
           "world": [
             15.273,
             17.393,
             28.798
           ],
-          "pixel": [
-            1051.66,
-            1205.91
-          ],
-          "label_ja": "依頼・シャルル村",
-          "icon_file": "D:/projects/AzurPromiliaKiboDetector/assets/local/AzurPromiliaData/apc/map_textures/bde474118e319095cdb47400a413f40e83e4e89444799cec0b26adb07b10a845.webp"
+          "category": "commission",
+          "icon_file": "map_textures/bde474118e319095cdb47400a413f40e83e4e89444799cec0b26adb07b10a845.webp"
         }
-      ],
-      "tiles": []
+      ]
     },
     {
-      "area_id": 701001,
       "scene_id": 701,
-      "name": "家园",
-      "width": 8192,
-      "height": 8192,
-      "reference_size": [
-        1536,
-        1536
-      ],
       "scene_size": [
         700,
         700
       ],
+      "width": 8192,
+      "height": 8192,
       "offset": [
         0,
         0
       ],
       "rotation": 90,
-      "image": "",
+      "tiles": [],
       "waypoints": [
         {
           "id": 70103,
-          "name": "牧场",
-          "category": "home_roadsign",
-          "mark_type_name": "家园路牌传送",
-          "worldmap_id": 200003,
           "world": [
             -19.815,
             100.175,
             -54.065
           ],
-          "pixel": [
-            3463.29,
-            3864.11
-          ]
+          "category": "home_roadsign"
         },
         {
           "id": 70104,
-          "name": "主宅",
-          "category": "home_roadsign",
-          "mark_type_name": "家园路牌传送",
-          "worldmap_id": 200004,
           "world": [
             -70.659,
             100.172,
             3.857
           ],
-          "pixel": [
-            4141.14,
-            3269.09
-          ]
+          "category": "home_roadsign"
         },
         {
           "id": 70105,
-          "name": "景观区",
-          "category": "home_roadsign",
-          "mark_type_name": "家园路牌传送",
-          "worldmap_id": 200005,
           "world": [
             82.2,
             99.74,
             -4.795
           ],
-          "pixel": [
-            4039.88,
-            5057.97
-          ]
+          "category": "home_roadsign"
         },
         {
           "id": 70106,
-          "name": "中央广场",
-          "category": "home_roadsign",
-          "mark_type_name": "家园路牌传送",
-          "worldmap_id": 200002,
           "world": [
             -4,
             99.94,
             13.39
           ],
-          "pixel": [
-            4252.7,
-            4049.19
-          ]
+          "category": "home_roadsign"
         }
-      ],
-      "tiles": []
+      ]
     }
   ]
 }

@@ -1,0 +1,13 @@
+/.venv-portable/
+/build/
+/dist/
+/data/
+/.local/
+/assets/local/
+/config/paths.json
+/dependencies/AzurLuaModLoader/
+/tools/traces/
+/references/
+/releases/
+__pycache__/
+*.pyc

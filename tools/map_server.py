@@ -1,77 +1,137 @@
 #!/usr/bin/env python3
-"""Serve the local Kibo map page and read-only game state on loopback."""
+"""Serve the local Kibo map and maintain its daily marker history on loopback."""
 
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timedelta, timezone
 import json
-import os
+import math
 import re
+import threading
+import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
-ROOT = Path(__file__).resolve().parents[1]
+if __package__:
+    from .kibo_paths import ROOT, asset_root, state_dir
+else:
+    from kibo_paths import ROOT, asset_root, state_dir
+
 MAPS_FILE = ROOT / "docs" / "mapdata" / "maps.json"
 PAGE = ROOT / "docs" / "map.html"
-CONFIG_FILE = ROOT / "config" / "paths.json"
+KIBO_NEAR_METERS = 20.0
+KIBO_GONE_GRACE_SECONDS = 3.0
+_history_lock = threading.Lock()
 
 
-def project_paths() -> dict:
+def update_kibo_history(state_path: Path, heartbeat_text: str, targets_text: str) -> list[dict]:
+    """Keep daily Kibo markers; infer a catch only after a nearby player and stable disappearance."""
+    heartbeat = _parse_headers(heartbeat_text)
+    target_headers, current = _parse_targets(targets_text)
+    if heartbeat.get("state") != "world" or target_headers.get("status") != "valid":
+        return _load_daily_entries(state_path)
+    scene = heartbeat.get("map")
+    if not scene:
+        return _load_daily_entries(state_path)
     try:
-        payload = json.loads(CONFIG_FILE.read_text(encoding="utf-8-sig"))
-        return payload if isinstance(payload, dict) else {}
-    except (OSError, json.JSONDecodeError):
-        return {}
+        player = [float(value) for value in heartbeat["player"].split(",")]
+        heartbeat_time = float(heartbeat.get("ts", "0"))
+    except (KeyError, ValueError):
+        return _load_daily_entries(state_path)
+    if len(player) != 3 or not all(math.isfinite(v) for v in player):
+        return _load_daily_entries(state_path)
+    if not heartbeat_time or abs(time.time() - heartbeat_time) > 5:
+        return []
 
-
-def state_dir(explicit: str | None) -> Path:
-    candidates = [Path(explicit)] if explicit else []
-    if os.environ.get("KIBO_STATE"):
-        candidates.append(Path(os.environ["KIBO_STATE"]))
-    configured = project_paths().get("state_dir")
-    if configured:
-        configured_path = Path(configured).expanduser()
-        candidates.append(configured_path if configured_path.is_absolute() else ROOT / configured_path)
-    local = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData/Local"))
-    roaming = Path(os.environ.get("APPDATA", Path.home() / "AppData/Roaming"))
-    candidates.extend([local / "AzurLua/state/kibo.detector", roaming / "AzurLua/state/kibo.detector"])
-    roots = [Path("D:/games"), Path("D:/apps"), Path("D:/projects"),
-             Path("C:/games"), Path("C:/apps"), Path("C:/projects"),
-             local, roaming, Path(os.environ.get("ProgramFiles", "C:/Program Files")),
-             Path(os.environ.get("ProgramFiles(x86)", "C:/Program Files (x86)"))]
-    for root in roots:
+    # The game API exposes HUD tips, not a confirmed caught flag. Preserve first-seen
+    # positions and require proximity plus a grace period before inferring a catch.
+    now = time.time()
+    game_day = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=9))) - timedelta(hours=4)
+    day = game_day.date().isoformat()
+    history_file = state_path / "daily-kibos.json"
+    with _history_lock:
         try:
-            children = list(root.iterdir())
-        except OSError:
+            history = json.loads(history_file.read_text(encoding="utf-8-sig"))
+            if not isinstance(history, dict):
+                history = {}
+        except (OSError, json.JSONDecodeError):
+            history = {}
+        if history.get("day") != day:
+            history = {"day": day, "entries": {}}
+        entries = history.setdefault("entries", {})
+        prefix = str(scene) + ":"
+        present = set()
+        for row in current:
+            key = prefix + row["id"]
+            present.add(key)
+            item = entries.get(key)
+            if not isinstance(item, dict):
+                item = {"id": row["id"], "scene": str(scene), "x": row["x"], "y": row["y"], "z": row["z"], "near": False, "status": "active"}
+                entries[key] = item
+            item.update({"x": row["x"], "y": row["y"], "z": row["z"], "status": "active", "missing_since": None})
+            if math.hypot(player[0] - row["x"], player[2] - row["z"]) <= KIBO_NEAR_METERS:
+                item["near"] = True
+        for key, item in entries.items():
+            if not key.startswith(prefix) or key in present or item.get("status") == "caught":
+                continue
+            if not item.get("near"):
+                # Keep the marker with no hidden/out-of-range label.
+                item["status"] = "active"
+                item["missing_since"] = None
+                continue
+            missing_since = item.get("missing_since")
+            if not isinstance(missing_since, (int, float)):
+                item["missing_since"] = now
+            elif now - missing_since >= KIBO_GONE_GRACE_SECONDS:
+                item["status"] = "caught_inferred"
+        history_file.parent.mkdir(parents=True, exist_ok=True)
+        temp_file = history_file.with_suffix(".tmp")
+        temp_file.write_text(json.dumps(history, ensure_ascii=False, indent=2), encoding="utf-8")
+        temp_file.replace(history_file)
+        return list(entries.values())
+
+
+def _load_daily_entries(state_path: Path) -> list[dict]:
+    game_day = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=9))) - timedelta(hours=4)
+    try:
+        history = json.loads((state_path / "daily-kibos.json").read_text(encoding="utf-8-sig"))
+        if history.get("day") == game_day.date().isoformat() and isinstance(history.get("entries"), dict):
+            return list(history["entries"].values())
+    except (OSError, json.JSONDecodeError, AttributeError):
+        pass
+    return []
+
+
+def _parse_headers(text: str) -> dict[str, str]:
+    result = {}
+    for line in text.splitlines():
+        if line.startswith("#") and "=" in line:
+            key, value = line[1:].split("=", 1)
+            result[key] = value
+    return result
+
+
+def _parse_targets(text: str) -> tuple[dict[str, str], list[dict]]:
+    headers = _parse_headers(text)
+    rows = []
+    for line in text.splitlines():
+        if not line or line.startswith("#"):
             continue
-        for child in children:
-            if child.is_dir() and "azurlua" in child.name.casefold():
-                candidates.append(child / "state/kibo.detector")
-    for candidate in candidates:
-        if candidate.is_dir() and (candidate / "heartbeat.txt").exists():
-            return candidate.resolve()
-    # The loader creates its state files only after the mod starts.
-    return candidates[0].resolve()
+        try:
+            values = [float(value) for value in line.split(",")]
+        except ValueError:
+            continue
+        if len(values) == 4 and all(math.isfinite(value) for value in values):
+            rows.append({"id": str(int(values[0])), "x": values[1], "y": values[2], "z": values[3]})
+    return headers, rows
 
 
 def resolve_asset(raw: str, root: Path) -> Path:
-    """Resolve a local asset path, including paths embedded on the bundle author's PC."""
-    path = Path(raw).expanduser()
-    candidates = [path] if path.is_absolute() else [root / path]
-    if path.is_absolute():
-        parts = [part.casefold() for part in path.parts]
-        if "apc" in parts:
-            index = parts.index("apc")
-            candidates.append(root.joinpath(*path.parts[index + 1:]))
-    for candidate in candidates:
-        try:
-            resolved = candidate.resolve(strict=True)
-            resolved.relative_to(root.resolve())
-            return resolved
-        except (OSError, ValueError):
-            continue
-    raise FileNotFoundError(f"Local asset not found under {root}: {raw}")
+    path = (root / raw).resolve(strict=True)
+    path.relative_to(root.resolve())
+    return path
 
 
 def load_maps(path: Path) -> dict:
@@ -106,15 +166,13 @@ class Handler(BaseHTTPRequestHandler):
         if parsed.path == "/api/data":
             try:
                 maps = load_maps(self.maps_path)
-                if not (self.state_path / "heartbeat.txt").is_file():
+                if not self.explicit_state and not (self.state_path / "heartbeat.txt").is_file():
                     Handler.state_path = state_dir(self.explicit_state)
                 try:
                     heartbeat = (self.state_path / "heartbeat.txt").read_text(encoding="utf-8-sig")
                     targets = (self.state_path / "targets.txt").read_text(encoding="utf-8-sig")
                 except FileNotFoundError:
-                    message = "Waiting for Kibo Detector. Start the game and enable kibo.detector."
-                    self._send(503, message.encode(), "text/plain; charset=utf-8")
-                    return
+                    heartbeat, targets = "#state=waiting\n", "#status=invalid\n"
                 public_maps = []
                 for entry in maps["maps"]:
                     public_entry = {key: value for key, value in entry.items() if key != "image"}
@@ -124,13 +182,18 @@ class Handler(BaseHTTPRequestHandler):
                         public_waypoint["icon_available"] = bool(waypoint.get("icon_file"))
                         public_entry["waypoints"].append(public_waypoint)
                     public_entry["image"] = bool(entry.get("image"))
+                    tiles = entry.get("tiles", [])
+                    if not all((self.asset_root / tile["image"]).is_file() for tile in tiles):
+                        tiles = []
                     public_entry["tiles"] = [{"row": tile["row"], "col": tile["col"],
                                               "width": tile.get("width", 1024),
                                               "height": tile.get("height", 1024)}
-                                              for tile in entry.get("tiles", [])]
+                                              for tile in tiles]
                     public_entry["tiles_available"] = len(public_entry["tiles"])
                     public_maps.append(public_entry)
-                payload = {"maps": public_maps, "heartbeat": heartbeat, "targets": targets}
+                kibo_history = update_kibo_history(self.state_path, heartbeat, targets)
+                payload = {"maps": public_maps, "heartbeat": heartbeat, "targets": targets,
+                           "kibo_history": kibo_history}
                 body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
                 self._send(200, body, "application/json; charset=utf-8")
             except (OSError, ValueError, json.JSONDecodeError) as exc:
@@ -204,11 +267,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Serve local Kibo coordinate map")
     parser.add_argument("--state-dir")
     parser.add_argument("--maps", default=str(MAPS_FILE))
-    configured_assets = project_paths().get("asset_root")
-    default_asset_root = Path(configured_assets) if configured_assets else ROOT / "assets/local/AzurPromiliaData/apc"
-    if not default_asset_root.is_absolute():
-        default_asset_root = ROOT / default_asset_root
-    parser.add_argument("--asset-root", default=str(default_asset_root), help="Allowed parent directory for local map images")
+    parser.add_argument("--asset-root", default=str(asset_root()), help="Allowed parent directory for local map images")
     parser.add_argument("--port", type=int, default=8770)
     parser.add_argument("--no-browser", action="store_true")
     args = parser.parse_args()

@@ -7,7 +7,7 @@ Species names are available in the local datamined tables, but the detector's cu
 ## Verified data
 
 - `targets.txt` rows are emitted by `mod/kibo.detector/main.lua` from `MainScreenTipsTarget.WorldMapId` plus `RefreshPosition`. The row ID is therefore the world-map/tip identifier used by the game, not a pet species identifier.
-- The locally collected runtime report at `D:\projects\AzurLuaModLoader\state\game-api.txt` contains pet identifiers (`petId`, `m_unitId`) and world-map identifiers (`m_WorldMapId`, `worldMapId`) in other types. It does not expose the `SpecialMonsterHudManager` or `MainScreenTipsTarget` declarations, so it does not establish which field links a tip to a pet species.
+- The locally collected runtime report at `<AzurLua>/state/game-api.txt` contains pet identifiers (`petId`, `m_unitId`) and world-map identifiers (`m_WorldMapId`, `worldMapId`) in other types. It does not expose the `SpecialMonsterHudManager` or `MainScreenTipsTarget` declarations, so it does not establish which field links a tip to a pet species.
 - `assets/local/AzurPromiliaData/apc/kibo_species.json` contains 258 species/config rows. Its IDs are in the `pet` table namespace (for example `500001`); each row also has a `unit` field (for example `200174`).
 - `assets/local/AzurPromiliaData/apc/kibo_sources.json` contains 215 species source rows with the same `500xxx` species-ID namespace, plus wild/fight spawn records and coordinates.
 - The observed detector IDs `6500266` and `6500371` do not occur in the local APC JSON tables. The files have no direct lookup from those IDs to either a species ID or a unit ID.
@@ -31,6 +31,6 @@ Keep species unresolved for now and preserve `WorldMapId` as the stable detector
 
 - Local mod producer: `mod/kibo.detector/main.lua`
 - Local data: `assets/local/AzurPromiliaData/apc/kibo_species.json`, `kibo_sources.json`
-- Local runtime discovery snapshot: `D:\projects\AzurLuaModLoader\state\game-api.txt` (machine-local; not committed)
+- Local runtime discovery snapshot: `<AzurLua>/state/game-api.txt` (machine-local; not committed)
 - [AzurPromiliaData repository](https://github.com/X-Zero-L/AzurPromiliaData)
 - [AzurLua-KIBO implementation](https://github.com/ZhuiLanMin/AzurLua-KIBO)

@@ -4,9 +4,7 @@
 from __future__ import annotations
 
 import argparse
-import json
 import math
-import os
 import re
 import sys
 import time
@@ -14,18 +12,13 @@ from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
 
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from tools.kibo_paths import state_dir
+
+
 NUMBER = r"-?[0-9]+(?:\.[0-9]+)?"
 ROW_RE = re.compile(rf"^([0-9]+),({NUMBER}),({NUMBER}),({NUMBER})$")
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
-
-def project_paths() -> dict[str, str]:
-    config = PROJECT_ROOT / "config" / "paths.json"
-    try:
-        payload = json.loads(config.read_text(encoding="utf-8-sig"))
-        return payload if isinstance(payload, dict) else {}
-    except (OSError, json.JSONDecodeError):
-        return {}
 
 
 @dataclass(frozen=True)
@@ -80,54 +73,8 @@ def parse_float(value: str | None) -> float | None:
 
 
 def resolve_state_dir(explicit: str | None) -> Path | None:
-    configured = project_paths().get("state_dir")
-    if explicit:
-        candidate = Path(explicit).expanduser()
-        return candidate if candidate.is_dir() else None
-
-    candidates: list[Path] = []
-    env_path = os.environ.get("KIBO_STATE")
-    if env_path:
-        candidates.append(Path(env_path).expanduser())
-    if configured:
-        candidate = Path(configured).expanduser()
-        candidates.append(candidate if candidate.is_absolute() else PROJECT_ROOT / candidate)
-
-    local = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData/Local"))
-    roaming = Path(os.environ.get("APPDATA", Path.home() / "AppData/Roaming"))
-    candidates.extend(
-        [
-            local / "AzurLua/state/kibo.detector",
-            roaming / "AzurLua/state/kibo.detector",
-            Path("D:/AzurLua/state/kibo.detector"),
-            Path("D:/apps/AzurLua/state/kibo.detector"),
-            local / "AzurLua/state/kibo.hudrange",
-            roaming / "AzurLua/state/kibo.hudrange",
-            Path("D:/AzurLua/state/kibo.hudrange"),
-            Path("D:/apps/AzurLua/state/kibo.hudrange"),
-        ]
-    )
-
-    scan_roots = [
-        Path("D:/games"), Path("D:/apps"), Path("D:/projects"),
-        Path("C:/games"), Path("C:/apps"), Path("C:/projects"), local, roaming,
-        Path(os.environ.get("ProgramFiles", "C:/Program Files")),
-        Path(os.environ.get("ProgramFiles(x86)", "C:/Program Files (x86)")),
-    ]
-    for root in scan_roots:
-        try:
-            children = list(root.iterdir())
-        except OSError:
-            continue
-        for child in children:
-            if child.is_dir() and "azurlua" in child.name.casefold():
-                candidates.append(child / "state/kibo.detector")
-                candidates.append(child / "state/kibo.hudrange")
-
-    for candidate in candidates:
-        if candidate.is_dir() and (candidate / "heartbeat.txt").exists():
-            return candidate
-    return None
+    path = state_dir(explicit)
+    return path if path.is_dir() else None
 
 
 def fmt_time(epoch: float | None) -> str:
@@ -150,7 +97,7 @@ def run(state_dir: Path, interval: float, stale_after: float) -> None:
     last_targets: list[Target] = []
     last_snapshot_update: float | None = None
 
-    print("Azur Promilia Kibo Detector MVP — Ctrl+C to exit")
+    print("Azur Promilia Kibo Detector MVP â€” Ctrl+C to exit")
     while True:
         now = time.time()
         heartbeat: dict[str, str] = {}
